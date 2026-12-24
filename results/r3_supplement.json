@@ -1,0 +1,69 @@
+{
+ "crosstab_type_x_form": {
+  "non-commercial|CC": {
+   "consistent": 21,
+   "understated": 12,
+   "indeterminate": 2,
+   "n": 35
+  },
+  "non-commercial|nonstd": {
+   "understated": 244,
+   "indeterminate": 126,
+   "consistent": 10,
+   "cross-restrictive": 4,
+   "n": 384
+  },
+  "share-alike|CC": {
+   "consistent": 111,
+   "indeterminate": 14,
+   "understated": 142,
+   "cross-restrictive": 5,
+   "overstated": 9,
+   "n": 281
+  },
+  "no-derivatives|CC": {
+   "understated": 1,
+   "n": 1
+  },
+  "other-custom|nonstd": {
+   "understated": 9,
+   "cross-restrictive": 2,
+   "n": 11
+  }
+ },
+ "audit_content_x_comparable": {
+  "unclear|unclear": 11,
+  "transformation|yes": 13,
+  "subset|yes": 10,
+  "full-copy|yes": 7,
+  "full-copy|unclear": 1,
+  "derived-only|no": 6,
+  "subset|unclear": 1,
+  "transformation|unclear": 1
+ },
+ "audit_identity_x_content": {
+  "unclear|unclear": 3,
+  "confirmed|transformation": 13,
+  "confirmed|subset": 10,
+  "confirmed|unclear": 8,
+  "confirmed|full-copy": 7,
+  "unclear|full-copy": 1,
+  "confirmed|derived-only": 5,
+  "unclear|subset": 1,
+  "unclear|transformation": 1,
+  "incorrect|derived-only": 1
+ },
+ "audit_adjusted": {
+  "point": 0.3438,
+  "lo": 0.2646,
+  "hi": 0.4148,
+  "if_unclear_comparable": 0.5043
+ },
+ "triage_increment": {
+  "added_restrictive": 2772,
+  "added_permissive": 923,
+  "added_total": 3695,
+  "restrictive_share_of_added": 0.7502,
+  "strict_understated_passed_by_triage": 405
+ }
+}

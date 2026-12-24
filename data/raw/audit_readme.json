@@ -1,0 +1,902 @@
+[
+ {
+  "id": "rebnej/coco-train-blip2-hp",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 200,
+  "len": 382,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "aquila0911/food101-test",
+  "dataset": "Food-101",
+  "alias": "food101",
+  "status": 200,
+  "len": 21,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "french-open-data/emprises-des-quartiers-iris-du-pays",
+  "dataset": "Iris",
+  "alias": "iris",
+  "status": 200,
+  "len": 990,
+  "kw_hit": true,
+  "snippet": " # Emprises des quartiers Iris du pays > [!NOTE] > Ce jeu de données Hugging Face est vide. Cette carte sert seulement à référencer le jeu de données **Emprises des quartiers Iris du pays** qui est disponible à l'adresse https://www.data.gouv.fr/datasets/655b2"
+ },
+ {
+  "id": "ncoates/yelp_review_full",
+  "dataset": "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+  "alias": "yelp",
+  "status": 200,
+  "len": 6335,
+  "kw_hit": true,
+  "snippet": " --- # Dataset Card for YelpReviewFull ## Table of Contents - [Dataset Description](#dataset-description) - [Dataset Summary](#dataset-summary) - [Supported Tasks and Leaderboards](#supported-tasks-and-leaderboards) - [Languages](#languages) - [Dataset Structu"
+ },
+ {
+  "id": "davanstrien/imdb-qwen3-test",
+  "dataset": "IMDB Large Movie Review Dataset",
+  "alias": "imdb",
+  "status": 200,
+  "len": 362,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "illuin-conteb/squad-chunked-150",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 664,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "dangtiendung1201/imdb-250",
+  "dataset": "IMDB Large Movie Review Dataset",
+  "alias": "imdb",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "g-ronimo/Imagenet-256-latents_dc-ae-f32c32-sana-1.0",
+  "dataset": "ImageNet / ILSVRC",
+  "alias": "imagenet",
+  "status": 200,
+  "len": 479,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "bitmind/MS-COCO-unique",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 200,
+  "len": 782,
+  "kw_hit": true,
+  "snippet": " "
+ },
+ {
+  "id": "vibhamasti/imagenet-subset-100x4-redo",
+  "dataset": "ImageNet / ILSVRC",
+  "alias": "imagenet",
+  "status": 200,
+  "len": 26855,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "Shadow0482/iris_main",
+  "dataset": "Iris",
+  "alias": "iris",
+  "status": 200,
+  "len": 28,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "AryaBondale2306/05-squad_v2",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 522,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "RoyArkh/27-11-gpt2agnews-mia_ag_news_client9",
+  "dataset": "AG News",
+  "alias": "ag-news",
+  "status": 200,
+  "len": 265,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "mxcui/maxmin-imdb-ppo-eval-prop0.2-alpha1.0-seed42-mean_kl0.05-EleutherAI-pythia-160m-lr1.4e-5",
+  "dataset": "IMDB Large Movie Review Dataset",
+  "alias": "imdb",
+  "status": 200,
+  "len": 386,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "MaxReynolds/cifar10_v2",
+  "dataset": "CIFAR-10 / CIFAR-100",
+  "alias": "cifar10",
+  "status": 200,
+  "len": 567,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for \"cifar10_v2\" [More Information needed](https://github.com/huggingface/datasets/blob/main/CONTRIBUTING.md#how-to-contribute-to-the-dataset-cards)"
+ },
+ {
+  "id": "Kelvin878/mvtec",
+  "dataset": "MVTec AD",
+  "alias": "mvtec",
+  "status": 200,
+  "len": 341,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "defence-lab/sst2",
+  "dataset": "Stanford Sentiment Treebank (SST / SST-2)",
+  "alias": "sst2",
+  "status": 200,
+  "len": 490,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "TutelJP/iris-animations",
+  "dataset": "Iris",
+  "alias": "iris",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "redacted-user-1/mvtec-ad",
+  "dataset": "MVTec AD",
+  "alias": "mvtec",
+  "status": 200,
+  "len": 1169,
+  "kw_hit": true,
+  "snippet": " # MVTec AD - Anomaly Detection Dataset This repository mirrors the **MVTec AD** dataset for CI/CD and non-commercial research workflows. ## License The data is released under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licens"
+ },
+ {
+  "id": "khoaliamle/MNIST_Number",
+  "dataset": "MNIST",
+  "alias": "mnist",
+  "status": 200,
+  "len": 87,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "Stoland/coco-sdxl-lineart-scribble-latents-25k",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 200,
+  "len": 1155,
+  "kw_hit": true,
+  "snippet": " # SDXL COCO Lineart/Scribble Latent Dataset 25k This dataset contains a 25k subset prepared for SDXL ControlNet training with synthetic lineart and scribble conditioning maps. The original training target images were encoded into SDXL VAE latents using: - `st"
+ },
+ {
+  "id": "HHS-Official/nhis-adult-summary-health-statistics",
+  "dataset": "Adult (Census Income)",
+  "alias": "adult",
+  "status": 200,
+  "len": 892,
+  "kw_hit": false,
+  "snippet": " # NHIS Adult Summary Health Statistics ## Description Interactive Summary Health Statistics for Adults provide annual estimates of selected health topics for adults aged 18 years and over based on final data from the National Health Interview Survey. ## Datas"
+ },
+ {
+  "id": "natejuw/fashion_mnist_pixel_values",
+  "dataset": "Fashion-MNIST",
+  "alias": "fashion-mnist",
+  "status": 200,
+  "len": 545,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "MarouaneSanhaji/ag_news_annotated",
+  "dataset": "AG News",
+  "alias": "ag-news",
+  "status": 200,
+  "len": 4837,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for ag_news_annotated This dataset has been created with [Argilla](https://github.com/argilla-io/argilla). As shown in the sections below, this dataset can be loaded into your Argilla server as explained in [Load with Argilla](#load-with-argill"
+ },
+ {
+  "id": "autoevaluate/autoeval-eval-squad-plain_text-c5543e-62761145468",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "Efficient-Large-Model/imagenet-llamagen-cache",
+  "dataset": "ImageNet / ILSVRC",
+  "alias": "imagenet",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "sert121/adult_data_instruction_fi_containing_r_m_c_a_e_shuffled_2",
+  "dataset": "Adult (Census Income)",
+  "alias": "adult",
+  "status": 200,
+  "len": 283,
+  "kw_hit": true,
+  "snippet": " --- language: en license: mit --- # Dataset Name adult_dataset_with_top_5_log_features # Features Used ['relationship', 'marital-status', 'capital-gain', 'age', 'education-num'] ## Dataset Description Top 5 features selected from the adult dataset using featu"
+ },
+ {
+  "id": "geonhyeongkim/imagenet-samples-for-pnpxai-experiments",
+  "dataset": "ImageNet / ILSVRC",
+  "alias": "imagenet",
+  "status": 200,
+  "len": 123,
+  "kw_hit": true,
+  "snippet": "# imagenet-sample-images 1000 images, one random image per image-net class. For easy visualization/exploration of classes. "
+ },
+ {
+  "id": "Kyleyee/eval_data_imdb_with_subsft_wrongp",
+  "dataset": "IMDB Large Movie Review Dataset",
+  "alias": "imdb",
+  "status": 200,
+  "len": 1289,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "hypha-space/mnist",
+  "dataset": "MNIST",
+  "alias": "mnist",
+  "status": 200,
+  "len": 315,
+  "kw_hit": true,
+  "snippet": " ### Licensing Information MIT Licence ### Citation Information ``` @article{lecun2010mnist, title={MNIST handwritten digit database}, author={LeCun, Yann and Cortes, Corinna and Burges, CJ}, journal={ATT Labs [Online]. Available: http://yann.lecun.com/exdb/mn"
+ },
+ {
+  "id": "golyuval/wikitext",
+  "dataset": "WikiText-103 (and WikiText-2)",
+  "alias": "wikitext",
+  "status": 200,
+  "len": 429,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "autoevaluate/autoeval-staging-eval-project-squad_v2-26568076-11755566",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 947,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for AutoTrain Evaluator This repository contains model predictions generated by [AutoTrain](https://huggingface.co/autotrain) for the following task and dataset: * Task: Question Answering * Model: deepset/bert-large-uncased-whole-word-masking-"
+ },
+ {
+  "id": "allenai/squad_v2",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 526,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "SamerAttrah/FER2013_blendshapes_dataset_example_Partial",
+  "dataset": "FER2013",
+  "alias": "fer2013",
+  "status": 200,
+  "len": 346,
+  "kw_hit": false,
+  "snippet": " This repository contains the dataset used in [Emotion estimation from video footage with LSTM](https://huggingface.co/papers/2501.13432). Code: https://github.com/Samir-atra/Emotion_estimation_from_video_footage_with_LSTM_ML_algorithm"
+ },
+ {
+  "id": "dojo/sst2_balanced",
+  "dataset": "Stanford Sentiment Treebank (SST / SST-2)",
+  "alias": "sst2",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "marhora/mnist-emnist-letter-digit",
+  "dataset": "MNIST",
+  "alias": "mnist",
+  "status": 200,
+  "len": 21,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "autoevaluate/autoeval-eval-ag_news-default-3c97aa-33465145016",
+  "dataset": "AG News",
+  "alias": "ag-news",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "BidirLM/mscoco_contrastive",
+  "dataset": "MS COCO",
+  "alias": "mscoco",
+  "status": 200,
+  "len": 1458,
+  "kw_hit": true,
+  "snippet": " > ⚠️ **Part of the BidirLM-Omni Collection** > This dataset is a specific modality sub-sample of the corpus used to train the [BidirLM-Omni](https://huggingface.co/BidirLM/BidirLM-Omni-2.5B-Embedding) models. > > **Looking for the full training mixture?** > I"
+ },
+ {
+  "id": "kaze-desu/caltech-101-2shot-fewshot",
+  "dataset": "Caltech-101",
+  "alias": "caltech-101",
+  "status": 200,
+  "len": 369,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "XiN0919/ImageNet-1k",
+  "dataset": "ImageNet / ILSVRC",
+  "alias": "imagenet-1k",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "Sonfix/coco_storage_builder",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "snegha24/mixed_squad_alpaca",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 424,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "sunovivid/sd2.1-base_coco-aes-scores",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 200,
+  "len": 316,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "pujan1245/imdb-genres",
+  "dataset": "IMDB Large Movie Review Dataset",
+  "alias": "imdb",
+  "status": 200,
+  "len": 2851,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for IMDb Movie Dataset: All Movies by Genre ## Dataset Description - **Homepage:** https://www.kaggle.com/datasets/rajugc/imdb-movies-dataset-based-on-genre?select=history.csv - **Repository:** - **Paper:** - **Leaderboard:** - **Point of Conta"
+ },
+ {
+  "id": "autoevaluate/autoeval-staging-eval-squad-plain_text-d52fee-14655993",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 917,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for AutoTrain Evaluator This repository contains model predictions generated by [AutoTrain](https://huggingface.co/autotrain) for the following task and dataset: * Task: Question Answering * Model: mrp/bert-finetuned-squad * Dataset: squad * Co"
+ },
+ {
+  "id": "Hieuman/hiatus-imdb_hard",
+  "dataset": "IMDB Large Movie Review Dataset",
+  "alias": "imdb",
+  "status": 200,
+  "len": 360,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "HPLT/ua-squad",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 1973,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for UAQuAD This is a revised version of [the Ukrainian SQuAD dataset](https://huggingface.co/datasets/FIdo-AI/ua-squad) intended for internal use in the HPLT project. The dataset is constructed as follows: * Examples with the answer appearing i"
+ },
+ {
+  "id": "RIW/medium_coco_test_10_1",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 200,
+  "len": 721,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "closji/mscoco_train_2014_openai_clip-vit-base-patch32_image_image_retrieval_pairs_2022-09-13",
+  "dataset": "MS COCO",
+  "alias": "mscoco",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "wchai/imagenet_train_256_sd-vae-ft-mse-flax",
+  "dataset": "ImageNet / ILSVRC",
+  "alias": "imagenet",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "Alex536/iris",
+  "dataset": "Iris",
+  "alias": "iris",
+  "status": 200,
+  "len": 21,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "SetFit/sst2",
+  "dataset": "Stanford Sentiment Treebank (SST / SST-2)",
+  "alias": "sst2",
+  "status": 200,
+  "len": 366,
+  "kw_hit": true,
+  "snippet": "# Stanford Sentiment Treebank - Binary [Stanford Sentiment Treebank](http://nlp.stanford.edu/sentiment/) with 2 labels: negative, positive Splits are from: [https://github.com/AcademiaSinicaNLPLab/sentiment_dataset/tree/master/data](https://github.com/Academia"
+ },
+ {
+  "id": "nntsuzu/COCO-Caption-flattened",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 200,
+  "len": 308,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "taesiri/imagenet_hard_review_data_r2",
+  "dataset": "ImageNet / ILSVRC",
+  "alias": "imagenet",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "Shanmuk4622/heaip-cifar10",
+  "dataset": "CIFAR-10 / CIFAR-100",
+  "alias": "cifar10",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "akilx/squad_with_distractors_v6",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 482,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "TurkuNLP/squad_v2_fi",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 3689,
+  "kw_hit": true,
+  "snippet": " ### Dataset Summary This is a Finnish SQuAD question answering dataset. It is a DeepL -based machine translation of the English SQuAD2.0 dataset which combines the 100,000 questions in SQuAD1.1 with over 50,000 unanswerable questions written adversarially by "
+ },
+ {
+  "id": "cau-ai-hackathon/imagenet-released",
+  "dataset": "ImageNet / ILSVRC",
+  "alias": "imagenet",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "ethz/food101",
+  "dataset": "Food-101",
+  "alias": "food101",
+  "status": 200,
+  "len": 14777,
+  "kw_hit": false,
+  "snippet": " # Dataset Card for Food-101 ## Table of Contents - [Table of Contents](#table-of-contents) - [Dataset Description](#dataset-description) - [Dataset Summary](#dataset-summary) - [Supported Tasks and Leaderboards](#supported-tasks-and-leaderboards) - [Languages"
+ },
+ {
+  "id": "tyzhu/coco_qa_one_obj",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 200,
+  "len": 305,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "anonymous-submission-hf/tactile-mnist-abc-dataset",
+  "dataset": "MNIST",
+  "alias": "mnist",
+  "status": 200,
+  "len": 1469,
+  "kw_hit": true,
+  "snippet": " # ABC Dataset Meshes from the [ABC dataset](https://deep-geometry.github.io/abc-dataset/). For the metadata, refer to the [metadata dataset](https://huggingface.co/datasets/[REDACTED]/abc-dataset-meta). The full dataset is available at the dataset's [website]"
+ },
+ {
+  "id": "ShotaroFukunaga/xview_coco_crop_1008",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "prism-lab/wikitext-103-prism-test-seed42",
+  "dataset": "WikiText-103 (and WikiText-2)",
+  "alias": "wikitext-103",
+  "status": 200,
+  "len": 269,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "Arkaen-AtC/mnist_bakery_data",
+  "dataset": "MNIST",
+  "alias": "mnist",
+  "status": 200,
+  "len": 3211,
+  "kw_hit": true,
+  "snippet": " # 🧁 MNIST Bakery Dataset ![digits samples](https://i.imgur.com/kcKvfR7.png) A procedurally synthesized variant of the classic MNIST dataset, created using **SideFX Houdini** and designed for experimentation in **data augmentation**, **synthetic data generati"
+ },
+ {
+  "id": "ARG-NCTU/Boat_unity_dataset_coco",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "torch-uncertainty/Places365",
+  "dataset": "Places365",
+  "alias": "places365",
+  "status": 200,
+  "len": 895,
+  "kw_hit": true,
+  "snippet": "## Dataset Description Places365 is a large-scale scene recognition dataset with 1.8M images across 365 scene categories. This split is derived from the **OpenOOD benchmark** OOD evaluation splits. - **Homepage:** http://places2.csail.mit.edu/ - **OpenOOD Benc"
+ },
+ {
+  "id": "tscf/project_1_dataset_2026_10_15_14_23_41_coco",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 200,
+  "len": 28,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "autoevaluate/autoeval-eval-squad-plain_text-865c05-93189145778",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "tim-lawson/wikitext-2-v1-pythia-70m-loss-16-gram",
+  "dataset": "WikiText-103 (and WikiText-2)",
+  "alias": "wikitext",
+  "status": 200,
+  "len": 413,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "Tm24sense/tokenized-yelp-reviews-distill",
+  "dataset": "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+  "alias": "yelp",
+  "status": 200,
+  "len": 514,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "RoyArkh/27-11-pythia160wikitext-mia_wikitext_client5",
+  "dataset": "WikiText-103 (and WikiText-2)",
+  "alias": "wikitext",
+  "status": 200,
+  "len": 265,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "Qualeafclover/webdataset-cifar100",
+  "dataset": "CIFAR-10 / CIFAR-100",
+  "alias": "cifar100",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "yuxuanw8/imdb-pref",
+  "dataset": "IMDB Large Movie Review Dataset",
+  "alias": "imdb",
+  "status": 200,
+  "len": 310,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "autoevaluate/autoeval-staging-eval-project-squad-6abc415f-12465657",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 900,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for AutoTrain Evaluator This repository contains model predictions generated by [AutoTrain](https://huggingface.co/autotrain) for the following task and dataset: * Task: Question Answering * Model: deepset/deberta-v3-large-squad2 * Dataset: squ"
+ },
+ {
+  "id": "sert121/adult_data_instruction_fi_containing_r_m_c_a_shuffled_0",
+  "dataset": "Adult (Census Income)",
+  "alias": "adult",
+  "status": 200,
+  "len": 266,
+  "kw_hit": true,
+  "snippet": " --- language: en license: mit --- # Dataset Name adult_dataset_with_top_4_log_features # Features Used ['relationship', 'marital-status', 'capital-gain', 'age'] ## Dataset Description Top 4 features selected from the adult dataset using feature importance ran"
+ },
+ {
+  "id": "akilx/squad_with_distractors_v5",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 474,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "allenai/squad_mc",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 184,
+  "kw_hit": true,
+  "snippet": " SQuAD: 100,000+ Questions for Machine Comprehension of Text NOTE: this is the **reformulated multiple choice version** of the SQuAD task, with downsampling."
+ },
+ {
+  "id": "autoevaluate/autoeval-eval-squad-plain_text-7a9df8-93264145812",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "gfi-authors/imagenet-metric-refs",
+  "dataset": "ImageNet / ILSVRC",
+  "alias": "imagenet",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "shahriaral/imdb",
+  "dataset": "IMDB Large Movie Review Dataset",
+  "alias": "imdb",
+  "status": 200,
+  "len": 7366,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for \"imdb\" ## Table of Contents - [Dataset Description](#dataset-description) - [Dataset Summary](#dataset-summary) - [Supported Tasks and Leaderboards](#supported-tasks-and-leaderboards) - [Languages](#languages) - [Dataset Structure](#dataset"
+ },
+ {
+  "id": "liuyanchen1015/VALUE_sst2_uninflect",
+  "dataset": "Stanford Sentiment Treebank (SST / SST-2)",
+  "alias": "sst2",
+  "status": 200,
+  "len": 517,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for \"VALUE_sst2_uninflect\" [More Information needed](https://github.com/huggingface/datasets/blob/main/CONTRIBUTING.md#how-to-contribute-to-the-dataset-cards)"
+ },
+ {
+  "id": "zlab-princeton/i1-places365-challenge2016-tfrecord",
+  "dataset": "Places365",
+  "alias": "places365",
+  "status": 200,
+  "len": 2157,
+  "kw_hit": true,
+  "snippet": " **i1: A Simple and Fully Open Recipe for Strong Text-to-Image Models**<br> [Boya Zeng](https://boyazeng.github.io), [Tianze Luo](https://luotianze666.github.io), [Shu Pu](https://urrealhero.github.io/MyPersonalWeb/), [Jucheng Shen](https://juchengshen.github."
+ },
+ {
+  "id": "zakerytclarke/mini_squad",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 2560,
+  "kw_hit": true,
+  "snippet": "# Mini Squad A simple transformation on the SQuAD dataset for training tiny language models. ## Overview The Mini Squad dataset is a modified version of the Stanford Question Answering Dataset (SQuAD). It focuses on extracting concise context sentences around "
+ },
+ {
+  "id": "hunarbatra/CLIP-LLaVA-Instruct-COCO-13k",
+  "dataset": "MS COCO",
+  "alias": "coco",
+  "status": 200,
+  "len": 606,
+  "kw_hit": true,
+  "snippet": " "
+ },
+ {
+  "id": "NONAME0924/processed_cifar10",
+  "dataset": "CIFAR-10 / CIFAR-100",
+  "alias": "cifar10",
+  "status": 200,
+  "len": 593,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "PsyMatrix/cls_agnews_TitleTextVsLabel__BaseTop4Balanced",
+  "dataset": "AG News",
+  "alias": "agnews",
+  "status": 200,
+  "len": 4529,
+  "kw_hit": false,
+  "snippet": " # Dataset Card for Dataset Name <!-- Provide a quick summary of the dataset. --> This dataset card aims to be a base template for new datasets. It has been generated using [this raw template](https://github.com/huggingface/huggingface_hub/blob/main/src/huggin"
+ },
+ {
+  "id": "jomaminoza/imagenet-paired-generation",
+  "dataset": "ImageNet / ILSVRC",
+  "alias": "imagenet",
+  "status": 200,
+  "len": 31884,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "ukyh/mnist",
+  "dataset": "MNIST",
+  "alias": "mnist",
+  "status": 200,
+  "len": 277,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "juanenrique28/imdb_500",
+  "dataset": "IMDB Large Movie Review Dataset",
+  "alias": "imdb",
+  "status": 200,
+  "len": 476,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "autoevaluate/autoeval-eval-ag_news-default-e5c2aa-26341144893",
+  "dataset": "AG News",
+  "alias": "ag-news",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "sert121/adult_data_instruction_fi_containing_r_m_c_test_shuffled_3",
+  "dataset": "Adult (Census Income)",
+  "alias": "adult",
+  "status": 200,
+  "len": 259,
+  "kw_hit": true,
+  "snippet": " --- language: en license: mit --- # Dataset Name adult_dataset_with_top_3_log_features # Features Used ['relationship', 'marital-status', 'capital-gain'] ## Dataset Description Top 3 features selected from the adult dataset using feature importance ranking. "
+ },
+ {
+  "id": "active-learning/test_mnist",
+  "dataset": "MNIST",
+  "alias": "mnist",
+  "status": 200,
+  "len": 461,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for \"test_mnist\" [More Information needed](https://github.com/huggingface/datasets/blob/main/CONTRIBUTING.md#how-to-contribute-to-the-dataset-cards)"
+ },
+ {
+  "id": "gjiachen2023/eurosat-16shot-b2n-test",
+  "dataset": "EuroSAT",
+  "alias": "eurosat",
+  "status": 200,
+  "len": 465,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "clip-benchmark/wds_vtab-svhn",
+  "dataset": "SVHN",
+  "alias": "svhn",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "whereismyusername/cifar100-fewshot-synthetic-512",
+  "dataset": "CIFAR-10 / CIFAR-100",
+  "alias": "cifar100",
+  "status": 404,
+  "len": 0,
+  "kw_hit": false,
+  "snippet": ""
+ },
+ {
+  "id": "aristrops/mvtec-concepts",
+  "dataset": "MVTec AD",
+  "alias": "mvtec",
+  "status": 200,
+  "len": 1554,
+  "kw_hit": true,
+  "snippet": " ## MVTec AD with concept annotations Concept-annotated version of MVTec AD, including generated anomalies. ## Structure ``` <category>/ ├── train/ ├── test/ ├── ground_truth/ ├── generated_anomalies/ └── concepts/ ├── <category>_dataset.csv # concepts extract"
+ },
+ {
+  "id": "MA-tokenweights/wikitext-103-raw-pythia-tfidf-topic-stratified-v1-articles",
+  "dataset": "WikiText-103 (and WikiText-2)",
+  "alias": "wikitext-103",
+  "status": 200,
+  "len": 703,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "Captainkk1/EuroSAT_fused",
+  "dataset": "EuroSAT",
+  "alias": "eurosat",
+  "status": 200,
+  "len": 28,
+  "kw_hit": false,
+  "snippet": " "
+ },
+ {
+  "id": "Yomm1927/squad-kor-augmented",
+  "dataset": "SQuAD v1.1 / v2.0",
+  "alias": "squad",
+  "status": 200,
+  "len": 574,
+  "kw_hit": true,
+  "snippet": " # Dataset Card for \"squad-kor-augmented\" [More Information needed](https://github.com/huggingface/datasets/blob/main/CONTRIBUTING.md#how-to-contribute-to-the-dataset-cards)"
+ },
+ {
+  "id": "yuxuanw8/imdb_sft-test_lm-gpt2-large-imdb-chipo-1ep-rmax-8820-seed-42_42_250_504",
+  "dataset": "IMDB Large Movie Review Dataset",
+  "alias": "imdb",
+  "status": 200,
+  "len": 978,
+  "kw_hit": false,
+  "snippet": " "
+ }
+]

@@ -1,0 +1,567 @@
+[
+  {
+    "canonical_name": "MVTec AD",
+    "aliases": [
+      "mvtec",
+      "mvtec-ad",
+      "mvtec_ad",
+      "mvtecad"
+    ],
+    "official_url": "https://www.mvtec.com/research-teaching/datasets/mvtec-ad",
+    "access_date": "2026-12-24",
+    "quote": "The data is released under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0). In particular, it is not allowed to use the dataset for commercial purposes.",
+    "upstream_category": "non-commercial",
+    "commercial_use": "not_allowed",
+    "derivatives_must_keep_terms": "yes",
+    "notes": "CC BY-NC-SA 4.0. Old URL mvtec.com/company/research/datasets/mvtec-ad redirects here. Page says contact MVTec if unsure about non-commercial clause."
+  },
+  {
+    "canonical_name": "VisA (Visual Anomaly)",
+    "aliases": [
+      "visa",
+      "visa-ad",
+      "visa_ad",
+      "spot-diff",
+      "spot_diff"
+    ],
+    "official_url": "https://github.com/amazon-science/spot-diff (README.md read via raw.githubusercontent.com)",
+    "access_date": "2026-12-24",
+    "quote": "The data is released under the CC BY 4.0 license.",
+    "upstream_category": "permissive",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "no",
+    "notes": "CC BY 4.0 (attribution). Underlying code in repo may have separate license; statement is for the data."
+  },
+  {
+    "canonical_name": "MS COCO",
+    "aliases": [
+      "coco",
+      "mscoco",
+      "ms-coco",
+      "ms_coco",
+      "coco2014",
+      "coco2017",
+      "coco_captions"
+    ],
+    "official_url": "https://cocodataset.org/#termsofuse",
+    "access_date": "2026-12-24",
+    "quote": "The annotations in this dataset along with this website belong to the COCO Consortium and are licensed under a Creative Commons Attribution 4.0 License. ... The COCO Consortium does not own the copyright of the images. Use of the images must abide by the Flickr Terms of Use.",
+    "upstream_category": "mixed-per-item",
+    "commercial_use": "conditional",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Annotations: CC BY 4.0. Images: owned by Flickr users, per-image licenses (Flickr Terms of Use); users take full responsibility. Software/API: BSD-style. termsofuse.htm path returns 404; page is the #termsofuse section of the SPA."
+  },
+  {
+    "canonical_name": "CIFAR-10 / CIFAR-100",
+    "aliases": [
+      "cifar10",
+      "cifar-10",
+      "cifar_10",
+      "cifar100",
+      "cifar-100",
+      "cifar_100",
+      "cifar"
+    ],
+    "official_url": "https://www.cs.toronto.edu/~kriz/cifar.html (redirected to https://cave.cs.toronto.edu/kriz/cifar.html)",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Page only asks: \"If you're going to use this dataset, please cite the tech report\". Images are a labeled subset of the 80 Million Tiny Images collection (web images)."
+  },
+  {
+    "canonical_name": "MNIST",
+    "aliases": [
+      "mnist",
+      "mnist_digits",
+      "lecun-mnist"
+    ],
+    "official_url": "https://web.archive.org/web/20210302011733/http://yann.lecun.com/exdb/mnist/",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Live http://yann.lecun.com/exdb/mnist/ now shows an empty Apache directory index (no content). Wayback snapshot 2021-03-02 of the original page has no license/terms text. Derived from NIST SD-1/SD-3."
+  },
+  {
+    "canonical_name": "Fashion-MNIST",
+    "aliases": [
+      "fashion-mnist",
+      "fashion_mnist",
+      "fashionmnist",
+      "fmnist",
+      "zalando"
+    ],
+    "official_url": "https://github.com/zalandoresearch/fashion-mnist (README.md and LICENSE)",
+    "access_date": "2026-12-24",
+    "quote": "The MIT License (MIT) Copyright © 2017 Zalando SE ... Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files",
+    "upstream_category": "permissive",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "no",
+    "notes": "MIT license covers the repo incl. dataset; copyright + permission notice must be kept in copies/substantial portions."
+  },
+  {
+    "canonical_name": "ImageNet / ILSVRC",
+    "aliases": [
+      "imagenet",
+      "imagenet-1k",
+      "imagenet1k",
+      "ilsvrc",
+      "ilsvrc2012",
+      "imagenet-21k",
+      "imagenet22k"
+    ],
+    "official_url": "https://web.archive.org/web/20251212044941/https://image-net.org/download.php",
+    "access_date": "2026-12-24",
+    "quote": "Researcher shall use the Database only for non-commercial research and educational purposes.",
+    "upstream_category": "non-commercial",
+    "commercial_use": "not_allowed",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Live image-net.org/download.php timed out (unreachable) on 2026-12-24; Wayback snapshot 2025-12-12 used. Terms of access require login/agreement; images copyrighted by third parties; access may be shared with associates only if they agree to the same terms."
+  },
+  {
+    "canonical_name": "CelebA",
+    "aliases": [
+      "celeba",
+      "celeb-a",
+      "celeb_a",
+      "celebfaces",
+      "celeba-hq"
+    ],
+    "official_url": "https://mmlab.ie.cuhk.edu.hk/projects/CelebA.html",
+    "access_date": "2026-12-24",
+    "quote": "The CelebA dataset is available for non-commercial research purposes only. ... You agree not to reproduce, duplicate, copy, sell, trade, resell or exploit for any commercial purposes, any portion of the images and any portion of derived data.",
+    "upstream_category": "non-commercial",
+    "commercial_use": "not_allowed",
+    "derivatives_must_keep_terms": "yes",
+    "notes": "Custom agreement; also forbids further copying/publishing/distribution of any portion of the dataset. Images from Internet, not owned by MMLAB. CelebA-HQ is a derivative (not separately verified)."
+  },
+  {
+    "canonical_name": "LFW (Labeled Faces in the Wild)",
+    "aliases": [
+      "lfw",
+      "lfw_people",
+      "lfw_pairs",
+      "labeled-faces-in-the-wild"
+    ],
+    "official_url": "https://web.archive.org/web/20250105180242/http://vis-www.cs.umass.edu/lfw/",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Live vis-www.cs.umass.edu/lfw/ failed (DNS not resolved) on 2026-12-24; Wayback snapshot 2025-01-05 used. Page has a disclaimer that LFW results \"should not be used to conclude that an algorithm is suitable for any commercial purpose\" but no license. Images are of public figures from news photos."
+  },
+  {
+    "canonical_name": "SVHN",
+    "aliases": [
+      "svhn",
+      "street-view-house-numbers",
+      "svhn_cropped"
+    ],
+    "official_url": "http://ufldl.stanford.edu/housenumbers/",
+    "access_date": "2026-12-24",
+    "quote": "Format 1: Full Numbers: train.tar.gz , test.tar.gz , extra.tar.gz (Note: for non-commercial use only)",
+    "upstream_category": "non-commercial",
+    "commercial_use": "not_allowed",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Same \"(Note: for non-commercial use only)\" on Format 2 cropped digits. No formal license otherwise."
+  },
+  {
+    "canonical_name": "STL-10",
+    "aliases": [
+      "stl10",
+      "stl-10",
+      "stl_10"
+    ],
+    "official_url": "https://cs.stanford.edu/~acoates/stl10/",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Page notes images were acquired from labeled examples on ImageNet, so ImageNet terms may be relevant upstream."
+  },
+  {
+    "canonical_name": "Oxford-IIIT Pet",
+    "aliases": [
+      "oxford-iiit-pet",
+      "oxford_iiit_pet",
+      "oxford-pets",
+      "oxford_pets",
+      "pets",
+      "oxfordiiitpet"
+    ],
+    "official_url": "https://www.robots.ox.ac.uk/~vgg/data/pets/",
+    "access_date": "2026-12-24",
+    "quote": "The dataset is available to download for commercial/research purposes under a Creative Commons Attribution-ShareAlike 4.0 International License. The copyright remains with the original owners of the images.",
+    "upstream_category": "share-alike",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "yes",
+    "notes": "CC BY-SA 4.0; image copyright stays with original owners."
+  },
+  {
+    "canonical_name": "Oxford 102 Flowers",
+    "aliases": [
+      "oxford_flowers102",
+      "flowers102",
+      "flowers-102",
+      "oxford-102-flowers",
+      "oxford_flowers"
+    ],
+    "official_url": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Page gives downloads and citation only."
+  },
+  {
+    "canonical_name": "Food-101",
+    "aliases": [
+      "food101",
+      "food-101",
+      "food_101"
+    ],
+    "official_url": "https://data.vision.ee.ethz.ch/cvl/datasets_extra/food-101/",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Page has description, download and citation only. Any license file inside the archive was not checked (5 GB download)."
+  },
+  {
+    "canonical_name": "Cityscapes",
+    "aliases": [
+      "cityscapes",
+      "cityscapes-dataset",
+      "cityscapes_fine"
+    ],
+    "official_url": "https://www.cityscapes-dataset.com/license/",
+    "access_date": "2026-12-24",
+    "quote": "MPII shall grant the user the basic right to use the dataset, limited in time to the duration of the user relationship, and limited in content to the intended scientific purposes of use.",
+    "upstream_category": "non-commercial",
+    "commercial_use": "not_allowed",
+    "derivatives_must_keep_terms": "yes",
+    "notes": "Custom Terms of Use (MPII). 4.2: users may not make the dataset, modified versions, or derived works from which data can be reconstructed accessible to third parties. Wording is \"scientific purposes\" rather than \"non-commercial\"; registration required."
+  },
+  {
+    "canonical_name": "PASCAL VOC",
+    "aliases": [
+      "voc",
+      "pascal-voc",
+      "pascal_voc",
+      "voc2007",
+      "voc2012",
+      "voc0712"
+    ],
+    "official_url": "http://host.robots.ox.ac.uk/pascal/VOC/ (redirected to https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/)",
+    "access_date": "2026-12-24",
+    "quote": "The VOC data includes images obtained from the \"flickr\" website. Use of these images must respect the corresponding terms of use: \"flickr\" terms of use",
+    "upstream_category": "mixed-per-item",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "No license for annotations stated on the main page; images governed by Flickr terms/per-image rights."
+  },
+  {
+    "canonical_name": "EuroSAT",
+    "aliases": [
+      "eurosat",
+      "euro-sat",
+      "eurosat_rgb",
+      "eurosat_ms"
+    ],
+    "official_url": "https://github.com/phelber/EuroSAT (README.md read via raw.githubusercontent.com)",
+    "access_date": "2026-12-24",
+    "quote": "The dataset is licensed under the MIT license. In general, Sentinel data is free and open to the public under EU law.",
+    "upstream_category": "permissive",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "no",
+    "notes": "MIT. README asks users to consider Copernicus Sentinel Data Terms and Conditions for underlying imagery."
+  },
+  {
+    "canonical_name": "GTSRB",
+    "aliases": [
+      "gtsrb",
+      "german-traffic-sign",
+      "gtsrb_dataset",
+      "gtsdb"
+    ],
+    "official_url": "https://benchmark.ini.rub.de/gtsrb_dataset.html (redirects to https://github.com/houbensebastian/GermanTrafficSignBenchmarks); download page https://sid.erda.dk/public/archives/daaeac0d7ce1152aea9b61d9f1e19370/published-archive.html",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Official site now redirects to a GitHub README; neither README nor the ERDA download archive page states a data license (only citation request; a GPLv2 tool is mentioned for software)."
+  },
+  {
+    "canonical_name": "Places365",
+    "aliases": [
+      "places365",
+      "places-365",
+      "places365_standard",
+      "places2",
+      "places205"
+    ],
+    "official_url": "http://places2.csail.mit.edu/download.html + linked request form https://docs.google.com/forms/d/e/1FAIpQLSetdVOXpHpU9mZ_BZhCKjke9nx9A3cklPVg4MbjkIcCzj3qbA/viewform",
+    "access_date": "2026-12-24",
+    "quote": "All the images belong to the image owners and can only be used for research purpose. The version 1 of the Places (Places365) is provided as an archive and legacy purposes, it can only be used to reproduce and compare the algorithms.",
+    "upstream_category": "non-commercial",
+    "commercial_use": "not_allowed",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Download now gated behind a request form; \"research purpose\" only (no explicit word \"non-commercial\"). Images owned by their owners."
+  },
+  {
+    "canonical_name": "Caltech-101",
+    "aliases": [
+      "caltech101",
+      "caltech-101",
+      "caltech_101"
+    ],
+    "official_url": "https://data.caltech.edu/records/mzrjq-6wc02",
+    "access_date": "2026-12-24",
+    "quote": "Rights License Creative Commons Attribution 4.0 International",
+    "upstream_category": "permissive",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "no",
+    "notes": "CaltechDATA record (DOI 10.22002/D1.20086), CC BY 4.0."
+  },
+  {
+    "canonical_name": "IMDB Large Movie Review Dataset",
+    "aliases": [
+      "imdb",
+      "imdb_reviews",
+      "aclimdb",
+      "large-movie-review",
+      "imdb-sentiment"
+    ],
+    "official_url": "https://ai.stanford.edu/~amaas/data/sentiment/",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Only site footer links to Stanford general \"Terms of use\"; no dataset license. Reviews are IMDb user content."
+  },
+  {
+    "canonical_name": "Stanford Sentiment Treebank (SST / SST-2)",
+    "aliases": [
+      "sst",
+      "sst2",
+      "sst-2",
+      "sst5",
+      "sst-5",
+      "glue_sst2",
+      "stanford-sentiment-treebank"
+    ],
+    "official_url": "https://web.archive.org/web/20251214012232/https://nlp.stanford.edu/sentiment/",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Live nlp.stanford.edu/sentiment/ timed out on 2026-12-24; Wayback snapshot 2025-12-14 used. No license text. Sentences come from Rotten Tomatoes reviews (Pang & Lee). SST-2 binary version is also distributed via GLUE (not checked)."
+  },
+  {
+    "canonical_name": "SQuAD v1.1 / v2.0",
+    "aliases": [
+      "squad",
+      "squad_v2",
+      "squad2",
+      "squad-v2",
+      "squad1.1",
+      "squad_v1"
+    ],
+    "official_url": "https://rajpurkar.github.io/SQuAD-explorer/",
+    "access_date": "2026-12-24",
+    "quote": "Download a copy of the dataset (distributed under the CC BY-SA 4.0 license)",
+    "upstream_category": "share-alike",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "yes",
+    "notes": "Statement appears next to v2.0 downloads on the explorer page; v1.1 assumed same page/terms but sentence is next to v2.0 links. Passages are from Wikipedia."
+  },
+  {
+    "canonical_name": "AG News",
+    "aliases": [
+      "ag_news",
+      "ag-news",
+      "agnews",
+      "ag_corpus"
+    ],
+    "official_url": "https://web.archive.org/web/20241231061224/http://groups.di.unipi.it/~gulli/AG_corpus_of_news_articles.html",
+    "access_date": "2026-12-24",
+    "quote": "You are encouraged to download this corpus for any non-commercial use. ... You are not authorized to change the corpus or to re-distribute (part of) it with a different name.",
+    "upstream_category": "non-commercial",
+    "commercial_use": "not_allowed",
+    "derivatives_must_keep_terms": "yes",
+    "notes": "Live groups.di.unipi.it page unreachable on 2026-12-24; Wayback snapshot 2024-12-31 used. News article copyright belongs to original sources. The Zhang et al. (2015) 4-class ag_news_csv is derived from this corpus; no separate license found for it."
+  },
+  {
+    "canonical_name": "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+    "aliases": [
+      "yelp",
+      "yelp_review_full",
+      "yelp_polarity",
+      "yelp-review-polarity",
+      "yelp_open_dataset"
+    ],
+    "official_url": "https://business.yelp.com/data/resources/open-dataset/ + Dataset License PDF https://s3-media0.fl.yelpcdn.com/assets/srv0/engineering_pages/f64cb2d3efcc/assets/vendor/Dataset_User_Agreement.pdf",
+    "access_date": "2026-12-24",
+    "quote": "Yelp grants you a royalty-free, non-exclusive, revocable, non-sublicensable, non-transferable, fully paid-up right and license during the Term to use, access, and create derivative works of the Data in electronic form for solely for academic use.",
+    "upstream_category": "non-commercial",
+    "commercial_use": "not_allowed",
+    "derivatives_must_keep_terms": "yes",
+    "notes": "Dataset terms (Last Updated July 7, 2023) forbid commercial use, sharing with third parties, redistribution. PDF text read via search excerpt of the official yelpcdn PDF; the open-dataset page says it is \"intended for educational use\". Yelp polarity/full (Zhang et al. 2015) derive from the 2015 Yelp challenge data."
+  },
+  {
+    "canonical_name": "WikiText-103 (and WikiText-2)",
+    "aliases": [
+      "wikitext",
+      "wikitext-103",
+      "wikitext103",
+      "wikitext-2",
+      "wikitext2",
+      "wikitext_103"
+    ],
+    "official_url": "https://www.salesforce.com/blog/the-wikitext-long-term-dependency-language-modeling-dataset/?bc=OTH",
+    "access_date": "2026-12-24",
+    "quote": "The dataset is available under the Creative Commons Attribution-ShareAlike License.",
+    "upstream_category": "share-alike",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "yes",
+    "notes": "Version not stated in text; link points to Wikipedia text of CC BY-SA 3.0 Unported. Older blog.einstein.ai / blog.salesforceairesearch.com URLs no longer resolve."
+  },
+  {
+    "canonical_name": "NSMC (Naver Sentiment Movie Corpus)",
+    "aliases": [
+      "nsmc",
+      "naver-sentiment-movie-corpus",
+      "naver_movie",
+      "e9t/nsmc"
+    ],
+    "official_url": "https://github.com/e9t/nsmc (README.md read via raw.githubusercontent.com)",
+    "access_date": "2026-12-24",
+    "quote": "## License <a rel=\"license\" href=\"http://creativecommons.org/publicdomain/zero/1.0/\"> <img ... alt=\"CC0\" />",
+    "upstream_category": "permissive",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "no",
+    "notes": "License section is a CC0 1.0 badge only. Reviews were scraped from Naver Movies (underlying user content)."
+  },
+  {
+    "canonical_name": "KorQuAD 1.0",
+    "aliases": [
+      "korquad",
+      "korquad1",
+      "korquad_v1",
+      "korquad-1.0",
+      "squad_kor_v1"
+    ],
+    "official_url": "https://korquad.github.io/category/1.0_ENG.html (also 1.0_KOR.html)",
+    "access_date": "2026-12-24",
+    "quote": "Download a copy of the dataset (distributed under the CC BY-ND 2.0 KR license )",
+    "upstream_category": "no-derivatives",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Korean page: \"KorQuAD 1.0의 데이터셋은 CC BY-ND 2.0 KR 라이센스를 따릅니다.\" ND: modified versions may not be distributed. KorQuAD 2.0 is also CC BY-ND 2.0 KR. Suggested URL /KorQuad%201.0/ is 404."
+  },
+  {
+    "canonical_name": "Naver Shopping Review Corpus (bab2min)",
+    "aliases": [
+      "naver_shopping",
+      "naver-shopping-review",
+      "bab2min/corpus",
+      "naver_shopping_review"
+    ],
+    "official_url": "https://github.com/bab2min/corpus (README.md and sentiment/README.md)",
+    "access_date": "2026-12-24",
+    "quote": "## 라이센스 Public Domain",
+    "upstream_category": "permissive",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "no",
+    "notes": "Repo-level README states \"Public Domain\". Data are 200k reviews collected from Naver Shopping (2020.06-07), so underlying review text rights are third-party."
+  },
+  {
+    "canonical_name": "Iris",
+    "aliases": [
+      "iris",
+      "iris_dataset",
+      "uci_iris"
+    ],
+    "official_url": "https://archive.ics.uci.edu/dataset/53/iris",
+    "access_date": "2026-12-24",
+    "quote": "This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.",
+    "upstream_category": "permissive",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "no",
+    "notes": "UCI ML Repository, DOI 10.24432/C56C76."
+  },
+  {
+    "canonical_name": "Adult (Census Income)",
+    "aliases": [
+      "adult",
+      "census-income",
+      "census_income",
+      "uci_adult",
+      "adult_income"
+    ],
+    "official_url": "https://archive.ics.uci.edu/dataset/2/adult",
+    "access_date": "2026-12-24",
+    "quote": "This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.",
+    "upstream_category": "permissive",
+    "commercial_use": "allowed",
+    "derivatives_must_keep_terms": "no",
+    "notes": "UCI ML Repository, DOI 10.24432/C5XW20."
+  },
+  {
+    "canonical_name": "FER2013",
+    "aliases": [
+      "fer2013",
+      "fer-2013",
+      "fer_2013",
+      "icml_face_data"
+    ],
+    "official_url": "https://www.kaggle.com/c/challenges-in-representation-learning-facial-expression-recognition-challenge/rules (and /data)",
+    "access_date": "2026-12-24",
+    "quote": "License Subject to Competition Rules",
+    "upstream_category": "other-custom",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Kaggle data tab states \"License Subject to Competition Rules\"; the rules only cover competition conduct (e.g., \"Privately sharing code or data outside of teams is not permitted\"), no general data-use license. Data prepared by Carrier & Courville; download requires Kaggle login + rule acceptance."
+  },
+  {
+    "canonical_name": "UCF101",
+    "aliases": [
+      "ucf101",
+      "ucf-101",
+      "ucf_101"
+    ],
+    "official_url": "https://www.crcv.ucf.edu/data/UCF101.php",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "Only \"© Copyright 2011 CRCV University of Central Florida\" site footer. Videos collected from YouTube."
+  },
+  {
+    "canonical_name": "Tiny ImageNet",
+    "aliases": [
+      "tiny-imagenet",
+      "tiny_imagenet",
+      "tinyimagenet",
+      "tiny-imagenet-200"
+    ],
+    "official_url": "https://cs231n.stanford.edu/ (download link http://cs231n.stanford.edu/tiny-imagenet-200.zip)",
+    "access_date": "2026-12-24",
+    "quote": "no license or terms stated on the official page",
+    "upstream_category": "unspecified",
+    "commercial_use": "unclear",
+    "derivatives_must_keep_terms": "unclear",
+    "notes": "No dedicated official page with terms found; cs231n home page does not mention it. It is a subset of ImageNet, whose terms are non-commercial research/education only."
+  }
+]

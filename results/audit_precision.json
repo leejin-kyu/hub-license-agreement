@@ -1,0 +1,829 @@
+{
+ "summary": {
+  "n": 100,
+  "copy_or_derivative": 87,
+  "false_positive": 8,
+  "unclear": 5,
+  "precision_strict": [
+   0.87,
+   0.79,
+   0.922
+  ],
+  "precision_lenient": [
+   0.92,
+   0.85,
+   0.959
+  ],
+  "restrictive_subset_n": 46,
+  "restrictive_subset_confirmed": 45,
+  "restrictive_precision": [
+   0.978,
+   0.887,
+   0.996
+  ],
+  "readme_404": 22,
+  "readme_prose_lt300": 38
+ },
+ "items": [
+  {
+   "id": "rebnej/coco-train-blip2-hp",
+   "dataset": "MS COCO",
+   "readme_status": 200,
+   "readme_chars": 382,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "aquila0911/food101-test",
+   "dataset": "Food-101",
+   "readme_status": 200,
+   "readme_chars": 21,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "french-open-data/emprises-des-quartiers-iris-du-pays",
+   "dataset": "Iris",
+   "readme_status": 200,
+   "readme_chars": 990,
+   "judgement": "false-positive",
+   "reason": "homonym (French IRIS statistical units)"
+  },
+  {
+   "id": "ncoates/yelp_review_full",
+   "dataset": "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+   "readme_status": 200,
+   "readme_chars": 6335,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "davanstrien/imdb-qwen3-test",
+   "dataset": "IMDB Large Movie Review Dataset",
+   "readme_status": 200,
+   "readme_chars": 362,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "illuin-conteb/squad-chunked-150",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 664,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "dangtiendung1201/imdb-250",
+   "dataset": "IMDB Large Movie Review Dataset",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "g-ronimo/Imagenet-256-latents_dc-ae-f32c32-sana-1.0",
+   "dataset": "ImageNet / ILSVRC",
+   "readme_status": 200,
+   "readme_chars": 479,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "bitmind/MS-COCO-unique",
+   "dataset": "MS COCO",
+   "readme_status": 200,
+   "readme_chars": 782,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "vibhamasti/imagenet-subset-100x4-redo",
+   "dataset": "ImageNet / ILSVRC",
+   "readme_status": 200,
+   "readme_chars": 26855,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Shadow0482/iris_main",
+   "dataset": "Iris",
+   "readme_status": 200,
+   "readme_chars": 28,
+   "judgement": "unclear",
+   "reason": "near-empty card; likely Iris"
+  },
+  {
+   "id": "AryaBondale2306/05-squad_v2",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 522,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "RoyArkh/27-11-gpt2agnews-mia_ag_news_client9",
+   "dataset": "AG News",
+   "readme_status": 200,
+   "readme_chars": 265,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "mxcui/maxmin-imdb-ppo-eval-prop0.2-alpha1.0-seed42-mean_kl0.05-EleutherAI-pythia-160m-lr1.4e-5",
+   "dataset": "IMDB Large Movie Review Dataset",
+   "readme_status": 200,
+   "readme_chars": 386,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "MaxReynolds/cifar10_v2",
+   "dataset": "CIFAR-10 / CIFAR-100",
+   "readme_status": 200,
+   "readme_chars": 567,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Kelvin878/mvtec",
+   "dataset": "MVTec AD",
+   "readme_status": 200,
+   "readme_chars": 341,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "defence-lab/sst2",
+   "dataset": "Stanford Sentiment Treebank (SST / SST-2)",
+   "readme_status": 200,
+   "readme_chars": 490,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "TutelJP/iris-animations",
+   "dataset": "Iris",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "false-positive",
+   "reason": "homonym (not the Iris flower data)"
+  },
+  {
+   "id": "redacted-user-1/mvtec-ad",
+   "dataset": "MVTec AD",
+   "readme_status": 200,
+   "readme_chars": 1169,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "khoaliamle/MNIST_Number",
+   "dataset": "MNIST",
+   "readme_status": 200,
+   "readme_chars": 87,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Stoland/coco-sdxl-lineart-scribble-latents-25k",
+   "dataset": "MS COCO",
+   "readme_status": 200,
+   "readme_chars": 1155,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "HHS-Official/nhis-adult-summary-health-statistics",
+   "dataset": "Adult (Census Income)",
+   "readme_status": 200,
+   "readme_chars": 892,
+   "judgement": "false-positive",
+   "reason": "homonym (adult health statistics)"
+  },
+  {
+   "id": "natejuw/fashion_mnist_pixel_values",
+   "dataset": "Fashion-MNIST",
+   "readme_status": 200,
+   "readme_chars": 545,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "MarouaneSanhaji/ag_news_annotated",
+   "dataset": "AG News",
+   "readme_status": 200,
+   "readme_chars": 4837,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "autoevaluate/autoeval-eval-squad-plain_text-c5543e-62761145468",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Efficient-Large-Model/imagenet-llamagen-cache",
+   "dataset": "ImageNet / ILSVRC",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "sert121/adult_data_instruction_fi_containing_r_m_c_a_e_shuffled_2",
+   "dataset": "Adult (Census Income)",
+   "readme_status": 200,
+   "readme_chars": 283,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "geonhyeongkim/imagenet-samples-for-pnpxai-experiments",
+   "dataset": "ImageNet / ILSVRC",
+   "readme_status": 200,
+   "readme_chars": 123,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Kyleyee/eval_data_imdb_with_subsft_wrongp",
+   "dataset": "IMDB Large Movie Review Dataset",
+   "readme_status": 200,
+   "readme_chars": 1289,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "hypha-space/mnist",
+   "dataset": "MNIST",
+   "readme_status": 200,
+   "readme_chars": 315,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "golyuval/wikitext",
+   "dataset": "WikiText-103 (and WikiText-2)",
+   "readme_status": 200,
+   "readme_chars": 429,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "autoevaluate/autoeval-staging-eval-project-squad_v2-26568076-11755566",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 947,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "allenai/squad_v2",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 526,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "SamerAttrah/FER2013_blendshapes_dataset_example_Partial",
+   "dataset": "FER2013",
+   "readme_status": 200,
+   "readme_chars": 346,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "dojo/sst2_balanced",
+   "dataset": "Stanford Sentiment Treebank (SST / SST-2)",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "marhora/mnist-emnist-letter-digit",
+   "dataset": "MNIST",
+   "readme_status": 200,
+   "readme_chars": 21,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "autoevaluate/autoeval-eval-ag_news-default-3c97aa-33465145016",
+   "dataset": "AG News",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "BidirLM/mscoco_contrastive",
+   "dataset": "MS COCO",
+   "readme_status": 200,
+   "readme_chars": 1458,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "kaze-desu/caltech-101-2shot-fewshot",
+   "dataset": "Caltech-101",
+   "readme_status": 200,
+   "readme_chars": 369,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "XiN0919/ImageNet-1k",
+   "dataset": "ImageNet / ILSVRC",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Sonfix/coco_storage_builder",
+   "dataset": "MS COCO",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "unclear",
+   "reason": "no card; could be COCO copy or tool output"
+  },
+  {
+   "id": "snegha24/mixed_squad_alpaca",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 424,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "sunovivid/sd2.1-base_coco-aes-scores",
+   "dataset": "MS COCO",
+   "readme_status": 200,
+   "readme_chars": 316,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "pujan1245/imdb-genres",
+   "dataset": "IMDB Large Movie Review Dataset",
+   "readme_status": 200,
+   "readme_chars": 2851,
+   "judgement": "false-positive",
+   "reason": "homonym (IMDb website metadata, not the review corpus)"
+  },
+  {
+   "id": "autoevaluate/autoeval-staging-eval-squad-plain_text-d52fee-14655993",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 917,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Hieuman/hiatus-imdb_hard",
+   "dataset": "IMDB Large Movie Review Dataset",
+   "readme_status": 200,
+   "readme_chars": 360,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "HPLT/ua-squad",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 1973,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "RIW/medium_coco_test_10_1",
+   "dataset": "MS COCO",
+   "readme_status": 200,
+   "readme_chars": 721,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "closji/mscoco_train_2014_openai_clip-vit-base-patch32_image_image_retrieval_pairs_2022-09-13",
+   "dataset": "MS COCO",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "wchai/imagenet_train_256_sd-vae-ft-mse-flax",
+   "dataset": "ImageNet / ILSVRC",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Alex536/iris",
+   "dataset": "Iris",
+   "readme_status": 200,
+   "readme_chars": 21,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "SetFit/sst2",
+   "dataset": "Stanford Sentiment Treebank (SST / SST-2)",
+   "readme_status": 200,
+   "readme_chars": 366,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "nntsuzu/COCO-Caption-flattened",
+   "dataset": "MS COCO",
+   "readme_status": 200,
+   "readme_chars": 308,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "taesiri/imagenet_hard_review_data_r2",
+   "dataset": "ImageNet / ILSVRC",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Shanmuk4622/heaip-cifar10",
+   "dataset": "CIFAR-10 / CIFAR-100",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "akilx/squad_with_distractors_v6",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 482,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "TurkuNLP/squad_v2_fi",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 3689,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "cau-ai-hackathon/imagenet-released",
+   "dataset": "ImageNet / ILSVRC",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "ethz/food101",
+   "dataset": "Food-101",
+   "readme_status": 200,
+   "readme_chars": 14777,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "tyzhu/coco_qa_one_obj",
+   "dataset": "MS COCO",
+   "readme_status": 200,
+   "readme_chars": 305,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "anonymous-submission-hf/tactile-mnist-abc-dataset",
+   "dataset": "MNIST",
+   "readme_status": 200,
+   "readme_chars": 1469,
+   "judgement": "unclear",
+   "reason": "new dataset named after MNIST; derivation unclear"
+  },
+  {
+   "id": "ShotaroFukunaga/xview_coco_crop_1008",
+   "dataset": "MS COCO",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "false-positive",
+   "reason": "format label (COCO annotation format)"
+  },
+  {
+   "id": "prism-lab/wikitext-103-prism-test-seed42",
+   "dataset": "WikiText-103 (and WikiText-2)",
+   "readme_status": 200,
+   "readme_chars": 269,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Arkaen-AtC/mnist_bakery_data",
+   "dataset": "MNIST",
+   "readme_status": 200,
+   "readme_chars": 3211,
+   "judgement": "unclear",
+   "reason": "name only; derivation unclear"
+  },
+  {
+   "id": "ARG-NCTU/Boat_unity_dataset_coco",
+   "dataset": "MS COCO",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "false-positive",
+   "reason": "format label (COCO annotation format)"
+  },
+  {
+   "id": "torch-uncertainty/Places365",
+   "dataset": "Places365",
+   "readme_status": 200,
+   "readme_chars": 895,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "tscf/project_1_dataset_2026_10_15_14_23_41_coco",
+   "dataset": "MS COCO",
+   "readme_status": 200,
+   "readme_chars": 28,
+   "judgement": "false-positive",
+   "reason": "format label (COCO export)"
+  },
+  {
+   "id": "autoevaluate/autoeval-eval-squad-plain_text-865c05-93189145778",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "tim-lawson/wikitext-2-v1-pythia-70m-loss-16-gram",
+   "dataset": "WikiText-103 (and WikiText-2)",
+   "readme_status": 200,
+   "readme_chars": 413,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Tm24sense/tokenized-yelp-reviews-distill",
+   "dataset": "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+   "readme_status": 200,
+   "readme_chars": 514,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "RoyArkh/27-11-pythia160wikitext-mia_wikitext_client5",
+   "dataset": "WikiText-103 (and WikiText-2)",
+   "readme_status": 200,
+   "readme_chars": 265,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Qualeafclover/webdataset-cifar100",
+   "dataset": "CIFAR-10 / CIFAR-100",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "yuxuanw8/imdb-pref",
+   "dataset": "IMDB Large Movie Review Dataset",
+   "readme_status": 200,
+   "readme_chars": 310,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "autoevaluate/autoeval-staging-eval-project-squad-6abc415f-12465657",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 900,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "sert121/adult_data_instruction_fi_containing_r_m_c_a_shuffled_0",
+   "dataset": "Adult (Census Income)",
+   "readme_status": 200,
+   "readme_chars": 266,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "akilx/squad_with_distractors_v5",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 474,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "allenai/squad_mc",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 184,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "autoevaluate/autoeval-eval-squad-plain_text-7a9df8-93264145812",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "gfi-authors/imagenet-metric-refs",
+   "dataset": "ImageNet / ILSVRC",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "shahriaral/imdb",
+   "dataset": "IMDB Large Movie Review Dataset",
+   "readme_status": 200,
+   "readme_chars": 7366,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "liuyanchen1015/VALUE_sst2_uninflect",
+   "dataset": "Stanford Sentiment Treebank (SST / SST-2)",
+   "readme_status": 200,
+   "readme_chars": 517,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "zlab-princeton/i1-places365-challenge2016-tfrecord",
+   "dataset": "Places365",
+   "readme_status": 200,
+   "readme_chars": 2157,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "zakerytclarke/mini_squad",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 2560,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "hunarbatra/CLIP-LLaVA-Instruct-COCO-13k",
+   "dataset": "MS COCO",
+   "readme_status": 200,
+   "readme_chars": 606,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "NONAME0924/processed_cifar10",
+   "dataset": "CIFAR-10 / CIFAR-100",
+   "readme_status": 200,
+   "readme_chars": 593,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "PsyMatrix/cls_agnews_TitleTextVsLabel__BaseTop4Balanced",
+   "dataset": "AG News",
+   "readme_status": 200,
+   "readme_chars": 4529,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "jomaminoza/imagenet-paired-generation",
+   "dataset": "ImageNet / ILSVRC",
+   "readme_status": 200,
+   "readme_chars": 31884,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "ukyh/mnist",
+   "dataset": "MNIST",
+   "readme_status": 200,
+   "readme_chars": 277,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "juanenrique28/imdb_500",
+   "dataset": "IMDB Large Movie Review Dataset",
+   "readme_status": 200,
+   "readme_chars": 476,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "autoevaluate/autoeval-eval-ag_news-default-e5c2aa-26341144893",
+   "dataset": "AG News",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "sert121/adult_data_instruction_fi_containing_r_m_c_test_shuffled_3",
+   "dataset": "Adult (Census Income)",
+   "readme_status": 200,
+   "readme_chars": 259,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "active-learning/test_mnist",
+   "dataset": "MNIST",
+   "readme_status": 200,
+   "readme_chars": 461,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "gjiachen2023/eurosat-16shot-b2n-test",
+   "dataset": "EuroSAT",
+   "readme_status": 200,
+   "readme_chars": 465,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "clip-benchmark/wds_vtab-svhn",
+   "dataset": "SVHN",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "whereismyusername/cifar100-fewshot-synthetic-512",
+   "dataset": "CIFAR-10 / CIFAR-100",
+   "readme_status": 404,
+   "readme_chars": 0,
+   "judgement": "unclear",
+   "reason": "synthetic images for CIFAR-100 classes; derivation unclear"
+  },
+  {
+   "id": "aristrops/mvtec-concepts",
+   "dataset": "MVTec AD",
+   "readme_status": 200,
+   "readme_chars": 1554,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "MA-tokenweights/wikitext-103-raw-pythia-tfidf-topic-stratified-v1-articles",
+   "dataset": "WikiText-103 (and WikiText-2)",
+   "readme_status": 200,
+   "readme_chars": 703,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Captainkk1/EuroSAT_fused",
+   "dataset": "EuroSAT",
+   "readme_status": 200,
+   "readme_chars": 28,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  },
+  {
+   "id": "Yomm1927/squad-kor-augmented",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "readme_status": 200,
+   "readme_chars": 574,
+   "judgement": "false-positive",
+   "reason": "wrong upstream (KorQuAD-derived, matched to SQuAD)"
+  },
+  {
+   "id": "yuxuanw8/imdb_sft-test_lm-gpt2-large-imdb-chipo-1ep-rmax-8820-seed-42_42_250_504",
+   "dataset": "IMDB Large Movie Review Dataset",
+   "readme_status": 200,
+   "readme_chars": 978,
+   "judgement": "copy-or-derivative",
+   "reason": "name and/or card indicate a copy, subset, format conversion, translation or derived set of the matched dataset"
+  }
+ ]
+}

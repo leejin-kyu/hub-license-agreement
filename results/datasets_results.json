@@ -1,0 +1,2322 @@
+{
+ "n": 7866,
+ "by_upfam": {
+  "mixed-per-item": {
+   "n": 1106,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0035
+   },
+   "missing": {
+    "k": 826,
+    "p": 0.7468,
+    "lo": 0.7204,
+    "hi": 0.7716
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0035
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0035
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0035
+   },
+   "indeterminate": {
+    "k": 67,
+    "p": 0.0606,
+    "lo": 0.048,
+    "hi": 0.0762
+   },
+   "unsupported-assertion": {
+    "k": 213,
+    "p": 0.1926,
+    "lo": 0.1704,
+    "hi": 0.2169
+   }
+  },
+  "no-derivatives": {
+   "n": 40,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0876
+   },
+   "missing": {
+    "k": 39,
+    "p": 0.975,
+    "lo": 0.8712,
+    "hi": 0.9956
+   },
+   "understated": {
+    "k": 1,
+    "p": 0.025,
+    "lo": 0.0044,
+    "hi": 0.1288
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0876
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0876
+   },
+   "indeterminate": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0876
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0876
+   }
+  },
+  "non-commercial": {
+   "n": 1703,
+   "consistent": {
+    "k": 31,
+    "p": 0.0182,
+    "lo": 0.0129,
+    "hi": 0.0257
+   },
+   "missing": {
+    "k": 1284,
+    "p": 0.754,
+    "lo": 0.733,
+    "hi": 0.7738
+   },
+   "understated": {
+    "k": 256,
+    "p": 0.1503,
+    "lo": 0.1341,
+    "hi": 0.1681
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0023
+   },
+   "cross-restrictive": {
+    "k": 4,
+    "p": 0.0023,
+    "lo": 0.0009,
+    "hi": 0.006
+   },
+   "indeterminate": {
+    "k": 128,
+    "p": 0.0752,
+    "lo": 0.0636,
+    "hi": 0.0887
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0023
+   }
+  },
+  "other-custom": {
+   "n": 37,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0941
+   },
+   "missing": {
+    "k": 26,
+    "p": 0.7027,
+    "lo": 0.5422,
+    "hi": 0.8251
+   },
+   "understated": {
+    "k": 9,
+    "p": 0.2432,
+    "lo": 0.1336,
+    "hi": 0.4012
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0941
+   },
+   "cross-restrictive": {
+    "k": 2,
+    "p": 0.0541,
+    "lo": 0.015,
+    "hi": 0.177
+   },
+   "indeterminate": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0941
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0941
+   }
+  },
+  "permissive": {
+   "n": 1154,
+   "consistent": {
+    "k": 209,
+    "p": 0.1811,
+    "lo": 0.16,
+    "hi": 0.2044
+   },
+   "missing": {
+    "k": 889,
+    "p": 0.7704,
+    "lo": 0.7452,
+    "hi": 0.7937
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0033
+   },
+   "overstated": {
+    "k": 22,
+    "p": 0.0191,
+    "lo": 0.0126,
+    "hi": 0.0287
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0033
+   },
+   "indeterminate": {
+    "k": 34,
+    "p": 0.0295,
+    "lo": 0.0212,
+    "hi": 0.0409
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0033
+   }
+  },
+  "share-alike": {
+   "n": 1562,
+   "consistent": {
+    "k": 111,
+    "p": 0.0711,
+    "lo": 0.0593,
+    "hi": 0.0849
+   },
+   "missing": {
+    "k": 1281,
+    "p": 0.8201,
+    "lo": 0.8003,
+    "hi": 0.8384
+   },
+   "understated": {
+    "k": 142,
+    "p": 0.0909,
+    "lo": 0.0776,
+    "hi": 0.1062
+   },
+   "overstated": {
+    "k": 9,
+    "p": 0.0058,
+    "lo": 0.003,
+    "hi": 0.0109
+   },
+   "cross-restrictive": {
+    "k": 5,
+    "p": 0.0032,
+    "lo": 0.0014,
+    "hi": 0.0075
+   },
+   "indeterminate": {
+    "k": 14,
+    "p": 0.009,
+    "lo": 0.0053,
+    "hi": 0.015
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0025
+   }
+  },
+  "unspecified": {
+   "n": 2264,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0017
+   },
+   "missing": {
+    "k": 1768,
+    "p": 0.7809,
+    "lo": 0.7634,
+    "hi": 0.7975
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0017
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0017
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0017
+   },
+   "indeterminate": {
+    "k": 187,
+    "p": 0.0826,
+    "lo": 0.072,
+    "hi": 0.0947
+   },
+   "unsupported-assertion": {
+    "k": 309,
+    "p": 0.1365,
+    "lo": 0.123,
+    "hi": 0.1512
+   }
+  }
+ },
+ "by_dataset": {
+  "AG News": {
+   "n": 345,
+   "consistent": {
+    "k": 1,
+    "p": 0.0029,
+    "lo": 0.0005,
+    "hi": 0.0162
+   },
+   "missing": {
+    "k": 294,
+    "p": 0.8522,
+    "lo": 0.8108,
+    "hi": 0.8857
+   },
+   "understated": {
+    "k": 26,
+    "p": 0.0754,
+    "lo": 0.0519,
+    "hi": 0.1081
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.011
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.011
+   },
+   "indeterminate": {
+    "k": 24,
+    "p": 0.0696,
+    "lo": 0.0472,
+    "hi": 0.1014
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.011
+   }
+  },
+  "Adult (Census Income)": {
+   "n": 640,
+   "consistent": {
+    "k": 63,
+    "p": 0.0984,
+    "lo": 0.0777,
+    "hi": 0.124
+   },
+   "missing": {
+    "k": 560,
+    "p": 0.875,
+    "lo": 0.8471,
+    "hi": 0.8984
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.006
+   },
+   "overstated": {
+    "k": 7,
+    "p": 0.0109,
+    "lo": 0.0053,
+    "hi": 0.0224
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.006
+   },
+   "indeterminate": {
+    "k": 10,
+    "p": 0.0156,
+    "lo": 0.0085,
+    "hi": 0.0285
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.006
+   }
+  },
+  "CIFAR-10 / CIFAR-100": {
+   "n": 373,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0102
+   },
+   "missing": {
+    "k": 294,
+    "p": 0.7882,
+    "lo": 0.7439,
+    "hi": 0.8266
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0102
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0102
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0102
+   },
+   "indeterminate": {
+    "k": 22,
+    "p": 0.059,
+    "lo": 0.0393,
+    "hi": 0.0877
+   },
+   "unsupported-assertion": {
+    "k": 57,
+    "p": 0.1528,
+    "lo": 0.1199,
+    "hi": 0.1929
+   }
+  },
+  "Caltech-101": {
+   "n": 98,
+   "consistent": {
+    "k": 3,
+    "p": 0.0306,
+    "lo": 0.0105,
+    "hi": 0.0862
+   },
+   "missing": {
+    "k": 93,
+    "p": 0.949,
+    "lo": 0.8861,
+    "hi": 0.978
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0377
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0377
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0377
+   },
+   "indeterminate": {
+    "k": 2,
+    "p": 0.0204,
+    "lo": 0.0056,
+    "hi": 0.0714
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0377
+   }
+  },
+  "CelebA": {
+   "n": 177,
+   "consistent": {
+    "k": 2,
+    "p": 0.0113,
+    "lo": 0.0031,
+    "hi": 0.0403
+   },
+   "missing": {
+    "k": 141,
+    "p": 0.7966,
+    "lo": 0.7313,
+    "hi": 0.8493
+   },
+   "understated": {
+    "k": 24,
+    "p": 0.1356,
+    "lo": 0.0928,
+    "hi": 0.1938
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0212
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0212
+   },
+   "indeterminate": {
+    "k": 10,
+    "p": 0.0565,
+    "lo": 0.031,
+    "hi": 0.1009
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0212
+   }
+  },
+  "Cityscapes": {
+   "n": 65,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0558
+   },
+   "missing": {
+    "k": 42,
+    "p": 0.6462,
+    "lo": 0.5248,
+    "hi": 0.7512
+   },
+   "understated": {
+    "k": 16,
+    "p": 0.2462,
+    "lo": 0.1576,
+    "hi": 0.3631
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0558
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0558
+   },
+   "indeterminate": {
+    "k": 7,
+    "p": 0.1077,
+    "lo": 0.0532,
+    "hi": 0.206
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0558
+   }
+  },
+  "EuroSAT": {
+   "n": 113,
+   "consistent": {
+    "k": 28,
+    "p": 0.2478,
+    "lo": 0.1774,
+    "hi": 0.3348
+   },
+   "missing": {
+    "k": 78,
+    "p": 0.6903,
+    "lo": 0.5999,
+    "hi": 0.7681
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0329
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0329
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0329
+   },
+   "indeterminate": {
+    "k": 7,
+    "p": 0.0619,
+    "lo": 0.0303,
+    "hi": 0.1224
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0329
+   }
+  },
+  "FER2013": {
+   "n": 37,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0941
+   },
+   "missing": {
+    "k": 26,
+    "p": 0.7027,
+    "lo": 0.5422,
+    "hi": 0.8251
+   },
+   "understated": {
+    "k": 9,
+    "p": 0.2432,
+    "lo": 0.1336,
+    "hi": 0.4012
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0941
+   },
+   "cross-restrictive": {
+    "k": 2,
+    "p": 0.0541,
+    "lo": 0.015,
+    "hi": 0.177
+   },
+   "indeterminate": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0941
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0941
+   }
+  },
+  "Fashion-MNIST": {
+   "n": 39,
+   "consistent": {
+    "k": 18,
+    "p": 0.4615,
+    "lo": 0.3157,
+    "hi": 0.6143
+   },
+   "missing": {
+    "k": 18,
+    "p": 0.4615,
+    "lo": 0.3157,
+    "hi": 0.6143
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0897
+   },
+   "overstated": {
+    "k": 1,
+    "p": 0.0256,
+    "lo": 0.0045,
+    "hi": 0.1318
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0897
+   },
+   "indeterminate": {
+    "k": 2,
+    "p": 0.0513,
+    "lo": 0.0142,
+    "hi": 0.1689
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0897
+   }
+  },
+  "Food-101": {
+   "n": 96,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0385
+   },
+   "missing": {
+    "k": 70,
+    "p": 0.7292,
+    "lo": 0.6327,
+    "hi": 0.808
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0385
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0385
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0385
+   },
+   "indeterminate": {
+    "k": 17,
+    "p": 0.1771,
+    "lo": 0.1136,
+    "hi": 0.2654
+   },
+   "unsupported-assertion": {
+    "k": 9,
+    "p": 0.0938,
+    "lo": 0.0501,
+    "hi": 0.1687
+   }
+  },
+  "GTSRB": {
+   "n": 20,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1611
+   },
+   "missing": {
+    "k": 16,
+    "p": 0.8,
+    "lo": 0.584,
+    "hi": 0.9193
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1611
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1611
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1611
+   },
+   "indeterminate": {
+    "k": 2,
+    "p": 0.1,
+    "lo": 0.0279,
+    "hi": 0.301
+   },
+   "unsupported-assertion": {
+    "k": 2,
+    "p": 0.1,
+    "lo": 0.0279,
+    "hi": 0.301
+   }
+  },
+  "IMDB Large Movie Review Dataset": {
+   "n": 806,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0047
+   },
+   "missing": {
+    "k": 640,
+    "p": 0.794,
+    "lo": 0.7648,
+    "hi": 0.8205
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0047
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0047
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0047
+   },
+   "indeterminate": {
+    "k": 88,
+    "p": 0.1092,
+    "lo": 0.0895,
+    "hi": 0.1326
+   },
+   "unsupported-assertion": {
+    "k": 78,
+    "p": 0.0968,
+    "lo": 0.0782,
+    "hi": 0.1191
+   }
+  },
+  "ImageNet / ILSVRC": {
+   "n": 784,
+   "consistent": {
+    "k": 7,
+    "p": 0.0089,
+    "lo": 0.0043,
+    "hi": 0.0183
+   },
+   "missing": {
+    "k": 588,
+    "p": 0.75,
+    "lo": 0.7185,
+    "hi": 0.779
+   },
+   "understated": {
+    "k": 126,
+    "p": 0.1607,
+    "lo": 0.1367,
+    "hi": 0.1881
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0049
+   },
+   "cross-restrictive": {
+    "k": 2,
+    "p": 0.0026,
+    "lo": 0.0007,
+    "hi": 0.0093
+   },
+   "indeterminate": {
+    "k": 61,
+    "p": 0.0778,
+    "lo": 0.061,
+    "hi": 0.0987
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0049
+   }
+  },
+  "Iris": {
+   "n": 201,
+   "consistent": {
+    "k": 70,
+    "p": 0.3483,
+    "lo": 0.2858,
+    "hi": 0.4164
+   },
+   "missing": {
+    "k": 112,
+    "p": 0.5572,
+    "lo": 0.4881,
+    "hi": 0.6242
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0188
+   },
+   "overstated": {
+    "k": 9,
+    "p": 0.0448,
+    "lo": 0.0237,
+    "hi": 0.0829
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0188
+   },
+   "indeterminate": {
+    "k": 10,
+    "p": 0.0498,
+    "lo": 0.0272,
+    "hi": 0.0891
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0188
+   }
+  },
+  "KorQuAD 1.0": {
+   "n": 40,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0876
+   },
+   "missing": {
+    "k": 39,
+    "p": 0.975,
+    "lo": 0.8712,
+    "hi": 0.9956
+   },
+   "understated": {
+    "k": 1,
+    "p": 0.025,
+    "lo": 0.0044,
+    "hi": 0.1288
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0876
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0876
+   },
+   "indeterminate": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0876
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0876
+   }
+  },
+  "LFW (Labeled Faces in the Wild)": {
+   "n": 20,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1611
+   },
+   "missing": {
+    "k": 15,
+    "p": 0.75,
+    "lo": 0.5313,
+    "hi": 0.8881
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1611
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1611
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1611
+   },
+   "indeterminate": {
+    "k": 2,
+    "p": 0.1,
+    "lo": 0.0279,
+    "hi": 0.301
+   },
+   "unsupported-assertion": {
+    "k": 3,
+    "p": 0.15,
+    "lo": 0.0524,
+    "hi": 0.3604
+   }
+  },
+  "MNIST": {
+   "n": 355,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0107
+   },
+   "missing": {
+    "k": 201,
+    "p": 0.5662,
+    "lo": 0.5142,
+    "hi": 0.6168
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0107
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0107
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0107
+   },
+   "indeterminate": {
+    "k": 25,
+    "p": 0.0704,
+    "lo": 0.0482,
+    "hi": 0.1019
+   },
+   "unsupported-assertion": {
+    "k": 129,
+    "p": 0.3634,
+    "lo": 0.3151,
+    "hi": 0.4146
+   }
+  },
+  "MS COCO": {
+   "n": 1064,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0036
+   },
+   "missing": {
+    "k": 798,
+    "p": 0.75,
+    "lo": 0.7231,
+    "hi": 0.7751
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0036
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0036
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0036
+   },
+   "indeterminate": {
+    "k": 61,
+    "p": 0.0573,
+    "lo": 0.0449,
+    "hi": 0.073
+   },
+   "unsupported-assertion": {
+    "k": 205,
+    "p": 0.1927,
+    "lo": 0.1701,
+    "hi": 0.2175
+   }
+  },
+  "MVTec AD": {
+   "n": 75,
+   "consistent": {
+    "k": 21,
+    "p": 0.28,
+    "lo": 0.191,
+    "hi": 0.3904
+   },
+   "missing": {
+    "k": 40,
+    "p": 0.5333,
+    "lo": 0.4216,
+    "hi": 0.6418
+   },
+   "understated": {
+    "k": 12,
+    "p": 0.16,
+    "lo": 0.094,
+    "hi": 0.2592
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0487
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0487
+   },
+   "indeterminate": {
+    "k": 2,
+    "p": 0.0267,
+    "lo": 0.0073,
+    "hi": 0.0921
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0487
+   }
+  },
+  "NSMC (Naver Sentiment Movie Corpus)": {
+   "n": 4,
+   "consistent": {
+    "k": 2,
+    "p": 0.5,
+    "lo": 0.15,
+    "hi": 0.85
+   },
+   "missing": {
+    "k": 2,
+    "p": 0.5,
+    "lo": 0.15,
+    "hi": 0.85
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.4899
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.4899
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.4899
+   },
+   "indeterminate": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.4899
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.4899
+   }
+  },
+  "Naver Shopping Review Corpus (bab2min)": {
+   "n": 3,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.5615
+   },
+   "missing": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.5615
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.5615
+   },
+   "overstated": {
+    "k": 3,
+    "p": 1.0,
+    "lo": 0.4385,
+    "hi": 1.0
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.5615
+   },
+   "indeterminate": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.5615
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.5615
+   }
+  },
+  "Oxford 102 Flowers": {
+   "n": 71,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0513
+   },
+   "missing": {
+    "k": 58,
+    "p": 0.8169,
+    "lo": 0.7115,
+    "hi": 0.8898
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0513
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0513
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0513
+   },
+   "indeterminate": {
+    "k": 9,
+    "p": 0.1268,
+    "lo": 0.0681,
+    "hi": 0.2237
+   },
+   "unsupported-assertion": {
+    "k": 4,
+    "p": 0.0563,
+    "lo": 0.0221,
+    "hi": 0.1361
+   }
+  },
+  "Oxford-IIIT Pet": {
+   "n": 44,
+   "consistent": {
+    "k": 14,
+    "p": 0.3182,
+    "lo": 0.2,
+    "hi": 0.4656
+   },
+   "missing": {
+    "k": 26,
+    "p": 0.5909,
+    "lo": 0.4441,
+    "hi": 0.7231
+   },
+   "understated": {
+    "k": 2,
+    "p": 0.0455,
+    "lo": 0.0126,
+    "hi": 0.1513
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0803
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0803
+   },
+   "indeterminate": {
+    "k": 2,
+    "p": 0.0455,
+    "lo": 0.0126,
+    "hi": 0.1513
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0803
+   }
+  },
+  "PASCAL VOC": {
+   "n": 42,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0838
+   },
+   "missing": {
+    "k": 28,
+    "p": 0.6667,
+    "lo": 0.5155,
+    "hi": 0.7899
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0838
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0838
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0838
+   },
+   "indeterminate": {
+    "k": 6,
+    "p": 0.1429,
+    "lo": 0.0672,
+    "hi": 0.2784
+   },
+   "unsupported-assertion": {
+    "k": 8,
+    "p": 0.1905,
+    "lo": 0.0998,
+    "hi": 0.333
+   }
+  },
+  "Places365": {
+   "n": 17,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.1843
+   },
+   "missing": {
+    "k": 12,
+    "p": 0.7059,
+    "lo": 0.4687,
+    "hi": 0.8672
+   },
+   "understated": {
+    "k": 5,
+    "p": 0.2941,
+    "lo": 0.1328,
+    "hi": 0.5313
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.1843
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.1843
+   },
+   "indeterminate": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.1843
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.1843
+   }
+  },
+  "SQuAD v1.1 / v2.0": {
+   "n": 981,
+   "consistent": {
+    "k": 48,
+    "p": 0.0489,
+    "lo": 0.0371,
+    "hi": 0.0643
+   },
+   "missing": {
+    "k": 801,
+    "p": 0.8165,
+    "lo": 0.7911,
+    "hi": 0.8395
+   },
+   "understated": {
+    "k": 108,
+    "p": 0.1101,
+    "lo": 0.092,
+    "hi": 0.1312
+   },
+   "overstated": {
+    "k": 7,
+    "p": 0.0071,
+    "lo": 0.0035,
+    "hi": 0.0147
+   },
+   "cross-restrictive": {
+    "k": 5,
+    "p": 0.0051,
+    "lo": 0.0022,
+    "hi": 0.0119
+   },
+   "indeterminate": {
+    "k": 12,
+    "p": 0.0122,
+    "lo": 0.007,
+    "hi": 0.0213
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0039
+   }
+  },
+  "STL-10": {
+   "n": 21,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1546
+   },
+   "missing": {
+    "k": 18,
+    "p": 0.8571,
+    "lo": 0.6536,
+    "hi": 0.9502
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1546
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1546
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1546
+   },
+   "indeterminate": {
+    "k": 1,
+    "p": 0.0476,
+    "lo": 0.0085,
+    "hi": 0.2267
+   },
+   "unsupported-assertion": {
+    "k": 2,
+    "p": 0.0952,
+    "lo": 0.0265,
+    "hi": 0.2891
+   }
+  },
+  "SVHN": {
+   "n": 24,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.138
+   },
+   "missing": {
+    "k": 16,
+    "p": 0.6667,
+    "lo": 0.4671,
+    "hi": 0.8203
+   },
+   "understated": {
+    "k": 4,
+    "p": 0.1667,
+    "lo": 0.0668,
+    "hi": 0.3585
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.138
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.138
+   },
+   "indeterminate": {
+    "k": 4,
+    "p": 0.1667,
+    "lo": 0.0668,
+    "hi": 0.3585
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.138
+   }
+  },
+  "Stanford Sentiment Treebank (SST / SST-2)": {
+   "n": 383,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0099
+   },
+   "missing": {
+    "k": 352,
+    "p": 0.9191,
+    "lo": 0.8874,
+    "hi": 0.9424
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0099
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0099
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0099
+   },
+   "indeterminate": {
+    "k": 14,
+    "p": 0.0366,
+    "lo": 0.0219,
+    "hi": 0.0604
+   },
+   "unsupported-assertion": {
+    "k": 17,
+    "p": 0.0444,
+    "lo": 0.0279,
+    "hi": 0.0699
+   }
+  },
+  "Tiny ImageNet": {
+   "n": 66,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.055
+   },
+   "missing": {
+    "k": 60,
+    "p": 0.9091,
+    "lo": 0.8155,
+    "hi": 0.9577
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.055
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.055
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.055
+   },
+   "indeterminate": {
+    "k": 2,
+    "p": 0.0303,
+    "lo": 0.0083,
+    "hi": 0.1039
+   },
+   "unsupported-assertion": {
+    "k": 4,
+    "p": 0.0606,
+    "lo": 0.0238,
+    "hi": 0.1457
+   }
+  },
+  "UCF101": {
+   "n": 53,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0676
+   },
+   "missing": {
+    "k": 44,
+    "p": 0.8302,
+    "lo": 0.7077,
+    "hi": 0.908
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0676
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0676
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0676
+   },
+   "indeterminate": {
+    "k": 5,
+    "p": 0.0943,
+    "lo": 0.041,
+    "hi": 0.2025
+   },
+   "unsupported-assertion": {
+    "k": 4,
+    "p": 0.0755,
+    "lo": 0.0297,
+    "hi": 0.1786
+   }
+  },
+  "VisA (Visual Anomaly)": {
+   "n": 56,
+   "consistent": {
+    "k": 25,
+    "p": 0.4464,
+    "lo": 0.3239,
+    "hi": 0.5759
+   },
+   "missing": {
+    "k": 26,
+    "p": 0.4643,
+    "lo": 0.3402,
+    "hi": 0.593
+   },
+   "understated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0642
+   },
+   "overstated": {
+    "k": 2,
+    "p": 0.0357,
+    "lo": 0.0098,
+    "hi": 0.1212
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0642
+   },
+   "indeterminate": {
+    "k": 3,
+    "p": 0.0536,
+    "lo": 0.0184,
+    "hi": 0.1461
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": -0.0,
+    "hi": 0.0642
+   }
+  },
+  "WikiText-103 (and WikiText-2)": {
+   "n": 537,
+   "consistent": {
+    "k": 49,
+    "p": 0.0912,
+    "lo": 0.0697,
+    "hi": 0.1186
+   },
+   "missing": {
+    "k": 454,
+    "p": 0.8454,
+    "lo": 0.8124,
+    "hi": 0.8735
+   },
+   "understated": {
+    "k": 32,
+    "p": 0.0596,
+    "lo": 0.0425,
+    "hi": 0.0829
+   },
+   "overstated": {
+    "k": 2,
+    "p": 0.0037,
+    "lo": 0.001,
+    "hi": 0.0135
+   },
+   "cross-restrictive": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0071
+   },
+   "indeterminate": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0071
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0071
+   }
+  },
+  "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)": {
+   "n": 216,
+   "consistent": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0175
+   },
+   "missing": {
+    "k": 151,
+    "p": 0.6991,
+    "lo": 0.6349,
+    "hi": 0.7563
+   },
+   "understated": {
+    "k": 43,
+    "p": 0.1991,
+    "lo": 0.1513,
+    "hi": 0.2574
+   },
+   "overstated": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0175
+   },
+   "cross-restrictive": {
+    "k": 2,
+    "p": 0.0093,
+    "lo": 0.0025,
+    "hi": 0.0331
+   },
+   "indeterminate": {
+    "k": 20,
+    "p": 0.0926,
+    "lo": 0.0607,
+    "hi": 0.1387
+   },
+   "unsupported-assertion": {
+    "k": 0,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0175
+   }
+  }
+ },
+ "restrictive_all": {
+  "n": 3342,
+  "consistent": {
+   "k": 142,
+   "p": 0.0425,
+   "lo": 0.0362,
+   "hi": 0.0499
+  },
+  "missing": {
+   "k": 2630,
+   "p": 0.787,
+   "lo": 0.7727,
+   "hi": 0.8005
+  },
+  "understated": {
+   "k": 408,
+   "p": 0.1221,
+   "lo": 0.1114,
+   "hi": 0.1336
+  },
+  "overstated": {
+   "k": 9,
+   "p": 0.0027,
+   "lo": 0.0014,
+   "hi": 0.0051
+  },
+  "cross-restrictive": {
+   "k": 11,
+   "p": 0.0033,
+   "lo": 0.0018,
+   "hi": 0.0059
+  },
+  "indeterminate": {
+   "k": 142,
+   "p": 0.0425,
+   "lo": 0.0362,
+   "hi": 0.0499
+  },
+  "unsupported-assertion": {
+   "k": 0,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0011
+  }
+ },
+ "understated_lic": [
+  [
+   "mit",
+   188
+  ],
+  [
+   "apache-2.0",
+   173
+  ],
+  [
+   "cc-by-4.0",
+   30
+  ],
+  [
+   "wtfpl",
+   3
+  ],
+  [
+   "odbl",
+   2
+  ],
+  [
+   "cc",
+   2
+  ],
+  [
+   "cc-by-3.0",
+   2
+  ],
+  [
+   "agpl-3.0",
+   1
+  ],
+  [
+   "cc0-1.0",
+   1
+  ],
+  [
+   "bsd-3-clause",
+   1
+  ]
+ ],
+ "unsupported_lic": [
+  [
+   "mit",
+   234
+  ],
+  [
+   "apache-2.0",
+   150
+  ],
+  [
+   "cc-by-4.0",
+   90
+  ],
+  [
+   "cc-by-2.0",
+   21
+  ],
+  [
+   "cc0-1.0",
+   12
+  ],
+  [
+   "cc",
+   5
+  ],
+  [
+   "bsd-3-clause-clear",
+   2
+  ],
+  [
+   "bsd-3-clause",
+   1
+  ],
+  [
+   "bsd-2-clause",
+   1
+  ],
+  [
+   "afl-3.0",
+   1
+  ]
+ ],
+ "dl_weighted_restrictive": {
+  "consistent": 0.7782,
+  "missing": 0.0887,
+  "understated": 0.0518,
+  "overstated": 0.0003,
+  "cross-restrictive": 0.0004,
+  "indeterminate": 0.0806,
+  "unsupported-assertion": 0.0,
+  "total_dl": 6401013
+ },
+ "dl_weighted_unspec_mixed": {
+  "consistent": 0.0,
+  "missing": 0.4104,
+  "understated": 0.0,
+  "overstated": 0.0,
+  "cross-restrictive": 0.0,
+  "indeterminate": 0.3859,
+  "unsupported-assertion": 0.2037,
+  "total_dl": 1780983
+ },
+ "top1": {
+  "AG News": [
+   "indeterminate",
+   "unknown",
+   105253
+  ],
+  "Adult (Census Income)": [
+   "consistent",
+   "cc0-1.0",
+   4193
+  ],
+  "CIFAR-10 / CIFAR-100": [
+   "indeterminate",
+   "unknown",
+   211830
+  ],
+  "Caltech-101": [
+   "missing",
+   null,
+   3821
+  ],
+  "CelebA": [
+   "indeterminate",
+   "other",
+   13740
+  ],
+  "Cityscapes": [
+   "missing",
+   null,
+   6351
+  ],
+  "EuroSAT": [
+   "indeterminate",
+   "unknown",
+   24735
+  ],
+  "FER2013": [
+   "understated",
+   "apache-2.0",
+   3411
+  ],
+  "Fashion-MNIST": [
+   "consistent",
+   "mit",
+   20747
+  ],
+  "Food-101": [
+   "indeterminate",
+   "unknown",
+   30610
+  ],
+  "GTSRB": [
+   "missing",
+   null,
+   11325
+  ],
+  "IMDB Large Movie Review Dataset": [
+   "indeterminate",
+   "other",
+   121625
+  ],
+  "ImageNet / ILSVRC": [
+   "understated",
+   "mit",
+   144302
+  ],
+  "Iris": [
+   "consistent",
+   "cc0-1.0",
+   22135
+  ],
+  "KorQuAD 1.0": [
+   "missing",
+   null,
+   295
+  ],
+  "LFW (Labeled Faces in the Wild)": [
+   "indeterminate",
+   "other",
+   8863
+  ],
+  "MNIST": [
+   "unsupported-assertion",
+   "mit",
+   74935
+  ],
+  "MS COCO": [
+   "missing",
+   null,
+   66383
+  ],
+  "MVTec AD": [
+   "consistent",
+   "cc-by-nc-sa-4.0",
+   63960
+  ],
+  "NSMC (Naver Sentiment Movie Corpus)": [
+   "consistent",
+   "cc-by-2.0",
+   434
+  ],
+  "Naver Shopping Review Corpus (bab2min)": [
+   "overstated",
+   "cc-by-nc-4.0",
+   238
+  ],
+  "Oxford 102 Flowers": [
+   "missing",
+   null,
+   5984
+  ],
+  "Oxford-IIIT Pet": [
+   "consistent",
+   "cc-by-sa-4.0",
+   16703
+  ],
+  "PASCAL VOC": [
+   "missing",
+   null,
+   79317
+  ],
+  "Places365": [
+   "missing",
+   null,
+   11385
+  ],
+  "SQuAD v1.1 / v2.0": [
+   "consistent",
+   "cc-by-sa-4.0",
+   170706
+  ],
+  "STL-10": [
+   "missing",
+   null,
+   3832
+  ],
+  "SVHN": [
+   "indeterminate",
+   "other",
+   16225
+  ],
+  "Stanford Sentiment Treebank (SST / SST-2)": [
+   "indeterminate",
+   "unknown",
+   46639
+  ],
+  "Tiny ImageNet": [
+   "missing",
+   null,
+   24137
+  ],
+  "UCF101": [
+   "missing",
+   null,
+   13810
+  ],
+  "VisA (Visual Anomaly)": [
+   "consistent",
+   "cc-by-4.0",
+   15521
+  ],
+  "WikiText-103 (and WikiText-2)": [
+   "consistent",
+   "cc-by-sa-3.0",
+   4440853
+  ],
+  "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)": [
+   "indeterminate",
+   "other",
+   56811
+  ]
+ },
+ "restrictive_dl10": {
+  "n": 2530,
+  "consistent": {
+   "k": 141,
+   "p": 0.0557,
+   "lo": 0.0474,
+   "hi": 0.0654
+  },
+  "missing": {
+   "k": 1866,
+   "p": 0.7375,
+   "lo": 0.7201,
+   "hi": 0.7543
+  },
+  "understated": {
+   "k": 365,
+   "p": 0.1443,
+   "lo": 0.1311,
+   "hi": 0.1585
+  },
+  "overstated": {
+   "k": 9,
+   "p": 0.0036,
+   "lo": 0.0019,
+   "hi": 0.0067
+  },
+  "cross-restrictive": {
+   "k": 8,
+   "p": 0.0032,
+   "lo": 0.0016,
+   "hi": 0.0062
+  },
+  "indeterminate": {
+   "k": 141,
+   "p": 0.0557,
+   "lo": 0.0474,
+   "hi": 0.0654
+  },
+  "unsupported-assertion": {
+   "k": 0,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0015
+  }
+ },
+ "C1_recall_restrictive": 0.0494,
+ "C1_flag_perm": 0.0191,
+ "audit_sample": [
+  "rebnej/coco-train-blip2-hp",
+  "aquila0911/food101-test",
+  "french-open-data/emprises-des-quartiers-iris-du-pays",
+  "ncoates/yelp_review_full",
+  "davanstrien/imdb-qwen3-test",
+  "illuin-conteb/squad-chunked-150",
+  "dangtiendung1201/imdb-250",
+  "g-ronimo/Imagenet-256-latents_dc-ae-f32c32-sana-1.0",
+  "bitmind/MS-COCO-unique",
+  "vibhamasti/imagenet-subset-100x4-redo",
+  "Shadow0482/iris_main",
+  "AryaBondale2306/05-squad_v2",
+  "RoyArkh/27-11-gpt2agnews-mia_ag_news_client9",
+  "mxcui/maxmin-imdb-ppo-eval-prop0.2-alpha1.0-seed42-mean_kl0.05-EleutherAI-pythia-160m-lr1.4e-5",
+  "MaxReynolds/cifar10_v2",
+  "Kelvin878/mvtec",
+  "defence-lab/sst2",
+  "TutelJP/iris-animations",
+  "redacted-user-1/mvtec-ad",
+  "khoaliamle/MNIST_Number",
+  "Stoland/coco-sdxl-lineart-scribble-latents-25k",
+  "HHS-Official/nhis-adult-summary-health-statistics",
+  "natejuw/fashion_mnist_pixel_values",
+  "MarouaneSanhaji/ag_news_annotated",
+  "autoevaluate/autoeval-eval-squad-plain_text-c5543e-62761145468",
+  "Efficient-Large-Model/imagenet-llamagen-cache",
+  "sert121/adult_data_instruction_fi_containing_r_m_c_a_e_shuffled_2",
+  "geonhyeongkim/imagenet-samples-for-pnpxai-experiments",
+  "Kyleyee/eval_data_imdb_with_subsft_wrongp",
+  "hypha-space/mnist",
+  "golyuval/wikitext",
+  "autoevaluate/autoeval-staging-eval-project-squad_v2-26568076-11755566",
+  "allenai/squad_v2",
+  "SamerAttrah/FER2013_blendshapes_dataset_example_Partial",
+  "dojo/sst2_balanced",
+  "marhora/mnist-emnist-letter-digit",
+  "autoevaluate/autoeval-eval-ag_news-default-3c97aa-33465145016",
+  "BidirLM/mscoco_contrastive",
+  "kaze-desu/caltech-101-2shot-fewshot",
+  "XiN0919/ImageNet-1k",
+  "Sonfix/coco_storage_builder",
+  "snegha24/mixed_squad_alpaca",
+  "sunovivid/sd2.1-base_coco-aes-scores",
+  "pujan1245/imdb-genres",
+  "autoevaluate/autoeval-staging-eval-squad-plain_text-d52fee-14655993",
+  "Hieuman/hiatus-imdb_hard",
+  "HPLT/ua-squad",
+  "RIW/medium_coco_test_10_1",
+  "closji/mscoco_train_2014_openai_clip-vit-base-patch32_image_image_retrieval_pairs_2022-09-13",
+  "wchai/imagenet_train_256_sd-vae-ft-mse-flax",
+  "Alex536/iris",
+  "SetFit/sst2",
+  "nntsuzu/COCO-Caption-flattened",
+  "taesiri/imagenet_hard_review_data_r2",
+  "Shanmuk4622/heaip-cifar10",
+  "akilx/squad_with_distractors_v6",
+  "TurkuNLP/squad_v2_fi",
+  "cau-ai-hackathon/imagenet-released",
+  "ethz/food101",
+  "tyzhu/coco_qa_one_obj",
+  "anonymous-submission-hf/tactile-mnist-abc-dataset",
+  "ShotaroFukunaga/xview_coco_crop_1008",
+  "prism-lab/wikitext-103-prism-test-seed42",
+  "Arkaen-AtC/mnist_bakery_data",
+  "ARG-NCTU/Boat_unity_dataset_coco",
+  "torch-uncertainty/Places365",
+  "tscf/project_1_dataset_2026_10_15_14_23_41_coco",
+  "autoevaluate/autoeval-eval-squad-plain_text-865c05-93189145778",
+  "tim-lawson/wikitext-2-v1-pythia-70m-loss-16-gram",
+  "Tm24sense/tokenized-yelp-reviews-distill",
+  "RoyArkh/27-11-pythia160wikitext-mia_wikitext_client5",
+  "Qualeafclover/webdataset-cifar100",
+  "yuxuanw8/imdb-pref",
+  "autoevaluate/autoeval-staging-eval-project-squad-6abc415f-12465657",
+  "sert121/adult_data_instruction_fi_containing_r_m_c_a_shuffled_0",
+  "akilx/squad_with_distractors_v5",
+  "allenai/squad_mc",
+  "autoevaluate/autoeval-eval-squad-plain_text-7a9df8-93264145812",
+  "gfi-authors/imagenet-metric-refs",
+  "shahriaral/imdb",
+  "liuyanchen1015/VALUE_sst2_uninflect",
+  "zlab-princeton/i1-places365-challenge2016-tfrecord",
+  "zakerytclarke/mini_squad",
+  "hunarbatra/CLIP-LLaVA-Instruct-COCO-13k",
+  "NONAME0924/processed_cifar10",
+  "PsyMatrix/cls_agnews_TitleTextVsLabel__BaseTop4Balanced",
+  "jomaminoza/imagenet-paired-generation",
+  "ukyh/mnist",
+  "juanenrique28/imdb_500",
+  "autoevaluate/autoeval-eval-ag_news-default-e5c2aa-26341144893",
+  "sert121/adult_data_instruction_fi_containing_r_m_c_test_shuffled_3",
+  "active-learning/test_mnist",
+  "gjiachen2023/eurosat-16shot-b2n-test",
+  "clip-benchmark/wds_vtab-svhn",
+  "whereismyusername/cifar100-fewshot-synthetic-512",
+  "aristrops/mvtec-concepts",
+  "MA-tokenweights/wikitext-103-raw-pythia-tfidf-topic-stratified-v1-articles",
+  "Captainkk1/EuroSAT_fused",
+  "Yomm1927/squad-kor-augmented",
+  "yuxuanw8/imdb_sft-test_lm-gpt2-large-imdb-chipo-1ep-rmax-8820-seed-42_42_250_504"
+ ]
+}

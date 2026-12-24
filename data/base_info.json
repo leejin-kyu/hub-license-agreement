@@ -1,0 +1,211 @@
+{
+ "skt/kogpt2-base-v2": {
+  "id": "skt/kogpt2-base-v2",
+  "tags": [
+   "license:cc-by-nc-sa-4.0"
+  ],
+  "card_license": "cc-by-nc-sa-4.0",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": false,
+  "downloads": 6067
+ },
+ "facebook/nllb-200-distilled-600M": {
+  "id": "facebook/nllb-200-distilled-600M",
+  "tags": [
+   "license:cc-by-nc-4.0"
+  ],
+  "card_license": "cc-by-nc-4.0",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": false,
+  "downloads": 532660
+ },
+ "CohereForAI/aya-23-8B": {
+  "id": "CohereLabs/aya-23-8B",
+  "tags": [
+   "license:cc-by-nc-4.0"
+  ],
+  "card_license": "cc-by-nc-4.0",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": "auto",
+  "downloads": 3189
+ },
+ "facebook/musicgen-small": {
+  "id": "facebook/musicgen-small",
+  "tags": [
+   "license:cc-by-nc-4.0"
+  ],
+  "card_license": "cc-by-nc-4.0",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": false,
+  "downloads": 120541
+ },
+ "CohereForAI/c4ai-command-r-v01": {
+  "id": "CohereLabs/c4ai-command-r-v01",
+  "tags": [
+   "license:cc-by-nc-4.0"
+  ],
+  "card_license": "cc-by-nc-4.0",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": "auto",
+  "downloads": 68314
+ },
+ "meta-llama/Llama-2-7b-hf": {
+  "id": "meta-llama/Llama-2-7b-hf",
+  "tags": [
+   "license:llama2"
+  ],
+  "card_license": "llama2",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": "manual",
+  "downloads": 134548
+ },
+ "meta-llama/Meta-Llama-3-8B": {
+  "id": "meta-llama/Meta-Llama-3-8B",
+  "tags": [
+   "license:llama3"
+  ],
+  "card_license": "llama3",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": "manual",
+  "downloads": 92600
+ },
+ "meta-llama/Llama-3.2-1B": {
+  "id": "meta-llama/Llama-3.2-1B",
+  "tags": [
+   "license:llama3.2"
+  ],
+  "card_license": "llama3.2",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": "manual",
+  "downloads": 463019
+ },
+ "google/gemma-2b": {
+  "id": "google/gemma-2b",
+  "tags": [
+   "license:gemma"
+  ],
+  "card_license": "gemma",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": "manual",
+  "downloads": 65283
+ },
+ "google/gemma-2-2b": {
+  "id": "google/gemma-2-2b",
+  "tags": [
+   "license:gemma"
+  ],
+  "card_license": "gemma",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": "manual",
+  "downloads": 74473
+ },
+ "bigscience/bloom-560m": {
+  "id": "bigscience/bloom-560m",
+  "tags": [
+   "license:bigscience-bloom-rail-1.0"
+  ],
+  "card_license": "bigscience-bloom-rail-1.0",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": false,
+  "downloads": 433082
+ },
+ "CompVis/stable-diffusion-v1-4": {
+  "id": "CompVis/stable-diffusion-v1-4",
+  "tags": [
+   "license:creativeml-openrail-m"
+  ],
+  "card_license": "creativeml-openrail-m",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": false,
+  "downloads": 210084
+ },
+ "Ultralytics/YOLOv8": {
+  "id": "Ultralytics/YOLOv8",
+  "tags": [
+   "license:agpl-3.0"
+  ],
+  "card_license": "agpl-3.0",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": false,
+  "downloads": 94076
+ },
+ "openai-community/gpt2": {
+  "id": "openai-community/gpt2",
+  "tags": [
+   "license:mit"
+  ],
+  "card_license": "mit",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": false,
+  "downloads": 27619073
+ },
+ "google-bert/bert-base-uncased": {
+  "id": "google-bert/bert-base-uncased",
+  "tags": [
+   "license:apache-2.0"
+  ],
+  "card_license": "apache-2.0",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": false,
+  "downloads": 27705104
+ },
+ "mistralai/Mistral-7B-v0.1": {
+  "id": "mistralai/Mistral-7B-v0.1",
+  "tags": [
+   "license:apache-2.0"
+  ],
+  "card_license": "apache-2.0",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": false,
+  "downloads": 161621
+ },
+ "Qwen/Qwen2.5-0.5B": {
+  "id": "Qwen/Qwen2.5-0.5B",
+  "tags": [
+   "license:apache-2.0"
+  ],
+  "card_license": "apache-2.0",
+  "card_license_name": null,
+  "card_license_link": "https://huggingface.co/Qwen/Qwen2.5-0.5B/blob/main/LICENSE",
+  "gated": false,
+  "downloads": 1183528
+ },
+ "EleutherAI/polyglot-ko-1.3b": {
+  "id": "EleutherAI/polyglot-ko-1.3b",
+  "tags": [
+   "license:apache-2.0"
+  ],
+  "card_license": "apache-2.0",
+  "card_license_name": null,
+  "card_license_link": null,
+  "gated": false,
+  "downloads": 1574
+ },
+ "microsoft/phi-2": {
+  "id": "microsoft/phi-2",
+  "tags": [
+   "license:mit"
+  ],
+  "card_license": "mit",
+  "card_license_name": null,
+  "card_license_link": "https://huggingface.co/microsoft/phi-2/resolve/main/LICENSE",
+  "gated": false,
+  "downloads": 132001
+ }
+}

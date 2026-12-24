@@ -1,0 +1,134 @@
+{
+ "C1_recall": 0.4127,
+ "C2_recall": 0.4186,
+ "C1_falseflag_perm": 0.009,
+ "C2_falseflag_perm": 0.0092,
+ "n_restr": 16215,
+ "n_perm": 16359,
+ "C2_gain_from_card_fields": 96,
+ "C1_by_upfam": {
+  "non-commercial": 0.6844,
+  "share-alike": 0.495,
+  "use-restricted": 0.3943
+ },
+ "C2_by_upfam": {
+  "non-commercial": 0.6855,
+  "share-alike": 0.495,
+  "use-restricted": 0.4007
+ },
+ "C1_by_rel": {
+  "adapter": 0.3189,
+  "finetune": 0.5614,
+  "merge": 0.1712,
+  "quantized": 0.6609,
+  "unspecified": 0.0
+ },
+ "license_file_present_restr": 0.0174,
+ "license_file_present_among_missing": 0.0027,
+ "gated_share_restr": 0.0157,
+ "logit_n": 7966,
+ "logit_events": 1355,
+ "logit": {
+  "const": {
+   "OR": 1.19,
+   "lo": 0.369,
+   "hi": 3.831,
+   "p": 0.7709
+  },
+  "logdl": {
+   "OR": 0.787,
+   "lo": 0.596,
+   "hi": 1.038,
+   "p": 0.0893
+  },
+  "age": {
+   "OR": 0.631,
+   "lo": 0.417,
+   "hi": 0.955,
+   "p": 0.0293
+  },
+  "licfile": {
+   "OR": 0.246,
+   "lo": 0.094,
+   "hi": 0.644,
+   "p": 0.0043
+  },
+  "rel_adapter": {
+   "OR": 0.248,
+   "lo": 0.052,
+   "hi": 1.186,
+   "p": 0.0808
+  },
+  "rel_quantized": {
+   "OR": 0.769,
+   "lo": 0.433,
+   "hi": 1.366,
+   "p": 0.3707
+  },
+  "rel_merge": {
+   "OR": 1.533,
+   "lo": 0.45,
+   "hi": 5.219,
+   "p": 0.4942
+  }
+ },
+ "logit_missing": {
+  "const": {
+   "OR": 0.353,
+   "lo": 0.07,
+   "hi": 1.769,
+   "p": 0.2052
+  },
+  "logdl": {
+   "OR": 0.613,
+   "lo": 0.356,
+   "hi": 1.055,
+   "p": 0.0771
+  },
+  "age": {
+   "OR": 1.269,
+   "lo": 0.633,
+   "hi": 2.542,
+   "p": 0.5018
+  },
+  "rel_adapter": {
+   "OR": 6.334,
+   "lo": 1.315,
+   "hi": 30.514,
+   "p": 0.0214
+  },
+  "rel_quantized": {
+   "OR": 1.003,
+   "lo": 0.296,
+   "hi": 3.398,
+   "p": 0.9963
+  },
+  "rel_merge": {
+   "OR": 19.993,
+   "lo": 4.435,
+   "hi": 90.142,
+   "p": 0.0001
+  }
+ },
+ "top1_consistent": {
+  "Qwen/Qwen2.5-0.5B": "consistent",
+  "google/gemma-2-2b": "consistent",
+  "google-bert/bert-base-uncased": "missing",
+  "mistralai/Mistral-7B-v0.1": "consistent",
+  "meta-llama/Llama-3.2-1B": "consistent",
+  "google/gemma-2b": "missing",
+  "Ultralytics/YOLOv8": "consistent",
+  "microsoft/phi-2": "indeterminate",
+  "facebook/nllb-200-distilled-600M": "consistent",
+  "openai-community/gpt2": "missing",
+  "meta-llama/Llama-2-7b-hf": "consistent",
+  "CohereLabs/c4ai-command-r-v01": "understated",
+  "meta-llama/Meta-Llama-3-8B": "consistent",
+  "facebook/musicgen-small": "consistent",
+  "CohereLabs/aya-23-8B": "consistent",
+  "bigscience/bloom-560m": "consistent",
+  "CompVis/stable-diffusion-v1-4": "consistent",
+  "EleutherAI/polyglot-ko-1.3b": "consistent",
+  "skt/kogpt2-base-v2": "consistent"
+ }
+}

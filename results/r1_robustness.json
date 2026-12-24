@@ -1,0 +1,686 @@
+{
+ "declared_only": {
+  "n": 712,
+  "understated": [
+   408,
+   0.573,
+   0.5364,
+   0.6089
+  ],
+  "consistent": [
+   142,
+   0.1994,
+   0.1717,
+   0.2304
+  ]
+ },
+ "multi_licence": {
+  "n_all": 32,
+  "n_restrictive": 31,
+  "ids_restrictive": [
+   [
+    "ellakemperman/imagenet-64-ffhq-features",
+    [
+     "cc-by-nc-sa-4.0",
+     "other"
+    ]
+   ],
+   [
+    "m-rui001/babeltele-squad-encodings",
+    [
+     "cc-by-sa-4.0",
+     "mit"
+    ]
+   ],
+   [
+    "TUKE-DeutscheTelekom/squad-sk",
+    [
+     "cc-by-sa-4.0",
+     "cc-by-4.0"
+    ]
+   ],
+   [
+    "Salesforce/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "Ilyaslouni/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "ialex55/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "TiGa-RCE/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "riazhumaima/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "Tej9515/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "HarvestEclipse/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "EliMC/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "scevans/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "divergente/wikitext-ptbr-1",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "Milabench/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "VanshTiwari15/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "Bas95/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "Grounded-Entropy/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "LDFQ/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "arndkohrs/wikitext-103-raw-decontaminated",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ],
+   [
+    "Axey07/wikitext",
+    [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ]
+   ]
+  ]
+ },
+ "multi_any": {
+  "n": 3342,
+  "missing": 0.787,
+  "understated": 0.1221,
+  "consistent": 0.0425,
+  "indeterminate": 0.0425,
+  "cross-restrictive": 0.0033,
+  "overstated": 0.0027
+ },
+ "multi_all": {
+  "n": 3342,
+  "missing": 0.787,
+  "understated": 0.1227,
+  "indeterminate": 0.0425,
+  "consistent": 0.0419,
+  "cross-restrictive": 0.0033,
+  "overstated": 0.0027
+ },
+ "single_only": {
+  "n": 3311,
+  "missing": 0.7943,
+  "understated": 0.1232,
+  "indeterminate": 0.0429,
+  "consistent": 0.0335,
+  "cross-restrictive": 0.0033,
+  "overstated": 0.0027
+ },
+ "canonical_repos": [
+  [
+   "uoft-cs/cifar10",
+   "CIFAR-10 / CIFAR-100",
+   [
+    "unknown"
+   ],
+   "indeterminate",
+   211830
+  ],
+  [
+   "uoft-cs/cifar100",
+   "CIFAR-10 / CIFAR-100",
+   [
+    "unknown"
+   ],
+   "indeterminate",
+   58536
+  ],
+  [
+   "ylecun/mnist",
+   "MNIST",
+   [
+    "mit"
+   ],
+   "unsupported-assertion",
+   74935
+  ],
+  [
+   "zalando-datasets/fashion_mnist",
+   "Fashion-MNIST",
+   [
+    "mit"
+   ],
+   "consistent",
+   20747
+  ],
+  [
+   "ILSVRC/imagenet-1k",
+   "ImageNet / ILSVRC",
+   [
+    "other"
+   ],
+   "indeterminate",
+   97459
+  ],
+  [
+   "ufldl-stanford/svhn",
+   "SVHN",
+   [
+    "other"
+   ],
+   "indeterminate",
+   16225
+  ],
+  [
+   "ethz/food101",
+   "Food-101",
+   [
+    "unknown"
+   ],
+   "indeterminate",
+   30610
+  ],
+  [
+   "stanfordnlp/imdb",
+   "IMDB Large Movie Review Dataset",
+   [
+    "other"
+   ],
+   "indeterminate",
+   121625
+  ],
+  [
+   "stanfordnlp/sst2",
+   "Stanford Sentiment Treebank (SST / SST-2)",
+   [
+    "unknown"
+   ],
+   "indeterminate",
+   46639
+  ],
+  [
+   "rajpurkar/squad",
+   "SQuAD v1.1 / v2.0",
+   [
+    "cc-by-sa-4.0"
+   ],
+   "consistent",
+   170706
+  ],
+  [
+   "rajpurkar/squad_v2",
+   "SQuAD v1.1 / v2.0",
+   [
+    "cc-by-sa-4.0"
+   ],
+   "consistent",
+   92836
+  ],
+  [
+   "KorQuAD/squad_kor_v1",
+   "SQuAD v1.1 / v2.0",
+   [
+    "cc-by-nd-4.0"
+   ],
+   "cross-restrictive",
+   1352
+  ],
+  [
+   "stanfordnlp/squad_adversarial",
+   "SQuAD v1.1 / v2.0",
+   [
+    "mit"
+   ],
+   "understated",
+   450
+  ],
+  [
+   "KorQuAD/squad_kor_v2",
+   "SQuAD v1.1 / v2.0",
+   [
+    "cc-by-nd-4.0"
+   ],
+   "cross-restrictive",
+   256
+  ],
+  [
+   "fancyzhx/ag_news",
+   "AG News",
+   [
+    "unknown"
+   ],
+   "indeterminate",
+   105253
+  ],
+  [
+   "Yelp/yelp_review_full",
+   "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+   [
+    "other"
+   ],
+   "indeterminate",
+   56811
+  ],
+  [
+   "fancyzhx/yelp_polarity",
+   "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+   [],
+   "missing",
+   10987
+  ],
+  [
+   "Salesforce/wikitext",
+   "WikiText-103 (and WikiText-2)",
+   [
+    "cc-by-sa-3.0",
+    "gfdl"
+   ],
+   "consistent",
+   4440853
+  ],
+  [
+   "e9t/nsmc",
+   "NSMC (Naver Sentiment Movie Corpus)",
+   [
+    "cc-by-2.0"
+   ],
+   "consistent",
+   434
+  ]
+ ],
+ "restrictive_excl_canonical": {
+  "n": 3331,
+  "missing": 0.7893,
+  "understated": 0.1222,
+  "consistent": 0.0417,
+  "indeterminate": 0.0414,
+  "cross-restrictive": 0.0027,
+  "overstated": 0.0027
+ },
+ "dlw_excl_canonical": {
+  "consistent": 0.1968,
+  "missing": 0.3954,
+  "understated": 0.235,
+  "indeterminate": 0.1707,
+  "total_dl": 1407825
+ },
+ "per_upstream": {
+  "MVTec AD": {
+   "consistent": 0.28,
+   "missing": 0.5333,
+   "understated": 0.16,
+   "n": 75
+  },
+  "CelebA": {
+   "consistent": 0.0113,
+   "missing": 0.7966,
+   "understated": 0.1356,
+   "n": 177
+  },
+  "ImageNet / ILSVRC": {
+   "consistent": 0.0089,
+   "missing": 0.75,
+   "understated": 0.1607,
+   "n": 784
+  },
+  "SVHN": {
+   "consistent": 0.0,
+   "missing": 0.6667,
+   "understated": 0.1667,
+   "n": 24
+  },
+  "Oxford-IIIT Pet": {
+   "consistent": 0.3182,
+   "missing": 0.5909,
+   "understated": 0.0455,
+   "n": 44
+  },
+  "Cityscapes": {
+   "consistent": 0.0,
+   "missing": 0.6462,
+   "understated": 0.2462,
+   "n": 65
+  },
+  "Places365": {
+   "consistent": 0.0,
+   "missing": 0.7059,
+   "understated": 0.2941,
+   "n": 17
+  },
+  "SQuAD v1.1 / v2.0": {
+   "consistent": 0.0489,
+   "missing": 0.8165,
+   "understated": 0.1101,
+   "n": 981
+  },
+  "AG News": {
+   "consistent": 0.0029,
+   "missing": 0.8522,
+   "understated": 0.0754,
+   "n": 345
+  },
+  "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)": {
+   "consistent": 0.0,
+   "missing": 0.6991,
+   "understated": 0.1991,
+   "n": 216
+  },
+  "WikiText-103 (and WikiText-2)": {
+   "consistent": 0.0912,
+   "missing": 0.8454,
+   "understated": 0.0596,
+   "n": 537
+  },
+  "KorQuAD 1.0": {
+   "consistent": 0.0,
+   "missing": 0.975,
+   "understated": 0.025,
+   "n": 40
+  },
+  "FER2013": {
+   "consistent": 0.0,
+   "missing": 0.7027,
+   "understated": 0.2432,
+   "n": 37
+  }
+ },
+ "macro": {
+  "consistent": 0.0586,
+  "missing": 0.737,
+  "understated": 0.1478
+ },
+ "loo_range": {
+  "consistent": [
+   0.0332,
+   0.0528
+  ],
+  "missing": [
+   0.7747,
+   0.7983
+  ],
+  "understated": [
+   0.1102,
+   0.134
+  ]
+ },
+ "loo_dlw_consistent": {
+  "MVTec AD": 0.7795,
+  "CelebA": 0.7875,
+  "ImageNet / ILSVRC": 0.9032,
+  "SVHN": 0.7804,
+  "Oxford-IIIT Pet": 0.7781,
+  "Cityscapes": 0.7806,
+  "Places365": 0.7814,
+  "SQuAD v1.1 / v2.0": 0.7823,
+  "AG News": 0.7934,
+  "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)": 0.7884,
+  "WikiText-103 (and WikiText-2)": 0.2355,
+  "KorQuAD 1.0": 0.7784,
+  "FER2013": 0.7795
+ },
+ "cluster_boot_95": {
+  "consistent": [
+   0.0143,
+   0.0772
+  ],
+  "missing": [
+   0.7334,
+   0.8193
+  ],
+  "understated": [
+   0.0904,
+   0.1604
+  ]
+ },
+ "dl_concentration": {
+  "top1": 0.6938,
+  "top5": 0.7759,
+  "top10": 0.8319,
+  "top1_id": "Salesforce/wikitext"
+ },
+ "dlw_excl_top1pct": {
+  "consistent": 0.0487,
+  "missing": 0.6075,
+  "understated": 0.2088,
+  "indeterminate": 0.1276,
+  "total_dl": 597776
+ },
+ "dlw_excl_top1": {
+  "consistent": 0.2758,
+  "missing": 0.2896,
+  "understated": 0.169,
+  "indeterminate": 0.2633,
+  "total_dl": 1960160
+ },
+ "dlw_excl_top5": {
+  "consistent": 0.1844,
+  "missing": 0.3957,
+  "understated": 0.1304,
+  "indeterminate": 0.2864,
+  "total_dl": 1434498
+ },
+ "dlw_log": {
+  "consistent": 0.0584,
+  "missing": 0.7291,
+  "understated": 0.1443,
+  "indeterminate": 0.0608
+ },
+ "cc_upstreams_declared": {
+  "n": 317,
+  "L1_exact": 119,
+  "L2_conditions": 127,
+  "L3_family": 132
+ },
+ "nc_upstreams_declared_NCbit": {
+  "n": 419,
+  "declares_NC": 31
+ },
+ "triage_datasets": {
+  "recall_restrictive": 0.8788,
+  "flag_rate_permissive": 0.8189
+ },
+ "triage_models": {
+  "recall_restrictive": 0.9169,
+  "flag_rate_permissive": 0.2827
+ },
+ "models_unique_ids": 32571,
+ "models_unique_restrictive": 16215,
+ "models_multiparent_pairs": 475,
+ "models_restr_excl_capped": {
+  "n": 11215,
+  "consistent": 0.5658,
+  "missing": 0.2828,
+  "understated": 0.1132,
+  "indeterminate": 0.0319,
+  "cross-restrictive": 0.0054,
+  "overstated": 0.0007
+ },
+ "models_restr_single_parent": {
+  "n": 16064,
+  "missing": 0.475,
+  "consistent": 0.41,
+  "understated": 0.084,
+  "indeterminate": 0.0264,
+  "cross-restrictive": 0.0041,
+  "overstated": 0.0005
+ },
+ "models_restr_dedup": {
+  "n": 16215,
+  "missing": 0.4775,
+  "consistent": 0.4077,
+  "understated": 0.0836,
+  "indeterminate": 0.0267,
+  "cross-restrictive": 0.0041,
+  "overstated": 0.0005
+ },
+ "audit_keys": [
+  "summary",
+  "items"
+ ],
+ "missing_by_family": {
+  "mixed-per-item": 0.7468,
+  "no-derivatives": 0.975,
+  "non-commercial": 0.754,
+  "other-custom": 0.7027,
+  "permissive": 0.7704,
+  "share-alike": 0.8201,
+  "unspecified": 0.7809
+ },
+ "source_datasets": {
+  "all_matched": {
+   "n": 7866,
+   "n_found_in_requery": 7866,
+   "with_source_datasets": 323,
+   "share": 0.0411,
+   "names_a_source_other_than_original": 169,
+   "resolves_to_matched_upstream": 77,
+   "top_values": [
+    [
+     "original",
+     155
+    ],
+    [
+     "extended|other-nist",
+     25
+    ],
+    [
+     "extended|other-80-Million-Tiny-Images",
+     17
+    ],
+    [
+     "extended|other-foodspotting",
+     14
+    ],
+    [
+     "extended|wikipedia",
+     11
+    ],
+    [
+     "extended|imagenet-1k",
+     10
+    ],
+    [
+     "squad_v2_french_translated",
+     8
+    ],
+    [
+     "extended|squad",
+     7
+    ]
+   ]
+  },
+  "restrictive": {
+   "n": 3342,
+   "n_found_in_requery": 3342,
+   "with_source_datasets": 141,
+   "share": 0.0422,
+   "names_a_source_other_than_original": 59,
+   "resolves_to_matched_upstream": 41,
+   "top_values": [
+    [
+     "original",
+     83
+    ],
+    [
+     "extended|wikipedia",
+     11
+    ],
+    [
+     "squad_v2_french_translated",
+     8
+    ],
+    [
+     "extended|squad",
+     7
+    ],
+    [
+     "derived",
+     3
+    ],
+    [
+     "Salesforce/wikitext",
+     3
+    ],
+    [
+     "https://www.robots.ox.ac.uk/~vgg/data/pets/",
+     2
+    ],
+    [
+     "squad",
+     2
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,618 @@
+{
+ "split_declared": {
+  "standard_CC_upstreams": {
+   "n": 317,
+   "understated": [
+    155,
+    0.489
+   ],
+   "consistent": [
+    132,
+    0.4164
+   ],
+   "indeterminate": [
+    16,
+    0.0505
+   ],
+   "overstated": [
+    9,
+    0.0284
+   ],
+   "cross-restrictive": [
+    5,
+    0.0158
+   ]
+  },
+  "nonstandard_upstreams": {
+   "n": 395,
+   "understated": [
+    253,
+    0.6405
+   ],
+   "indeterminate": [
+    126,
+    0.319
+   ],
+   "consistent": [
+    10,
+    0.0253
+   ],
+   "cross-restrictive": [
+    6,
+    0.0152
+   ]
+  }
+ },
+ "strict_permissive_understated": {
+  "n": 405,
+  "of_declared": 0.5688,
+  "top": [
+   [
+    "mit",
+    188
+   ],
+   [
+    "apache-2.0",
+    173
+   ],
+   [
+    "cc-by-4.0",
+    30
+   ],
+   [
+    "wtfpl",
+    3
+   ],
+   [
+    "cc",
+    2
+   ],
+   [
+    "cc-by-3.0",
+    2
+   ]
+  ]
+ },
+ "understated_nonpermissive": [
+  [
+   [
+    "non-commercial",
+    "odbl"
+   ],
+   2
+  ],
+  [
+   [
+    "non-commercial",
+    "agpl-3.0"
+   ],
+   1
+  ]
+ ],
+ "H2_declared_non-commercial": [
+  256,
+  419,
+  0.611
+ ],
+ "H2_declared_share-alike": [
+  142,
+  281,
+  0.5053
+ ],
+ "heterogeneity": {
+  "AG News": {
+   "matched": 345,
+   "specific": 27,
+   "distinct": 3,
+   "dominant": "mit",
+   "dominant_share": 0.667,
+   "D": 0.484
+  },
+  "Adult (Census Income)": {
+   "matched": 640,
+   "specific": 70,
+   "distinct": 7,
+   "dominant": "cc-by-4.0",
+   "dominant_share": 0.657,
+   "D": 0.554
+  },
+  "CIFAR-10 / CIFAR-100": {
+   "matched": 373,
+   "specific": 61,
+   "distinct": 8,
+   "dominant": "mit",
+   "dominant_share": 0.557,
+   "D": 0.627
+  },
+  "Caltech-101": {
+   "matched": 98,
+   "specific": 3,
+   "distinct": 2,
+   "dominant": "cc-by-4.0",
+   "dominant_share": 0.667,
+   "D": 0.667
+  },
+  "CelebA": {
+   "matched": 177,
+   "specific": 26,
+   "distinct": 7,
+   "dominant": "mit",
+   "dominant_share": 0.538,
+   "D": 0.655
+  },
+  "Cityscapes": {
+   "matched": 65,
+   "specific": 16,
+   "distinct": 2,
+   "dominant": "apache-2.0",
+   "dominant_share": 0.688,
+   "D": 0.458
+  },
+  "EuroSAT": {
+   "matched": 113,
+   "specific": 28,
+   "distinct": 3,
+   "dominant": "mit",
+   "dominant_share": 0.679,
+   "D": 0.505
+  },
+  "FER2013": {
+   "matched": 37,
+   "specific": 11,
+   "distinct": 4,
+   "dominant": "mit",
+   "dominant_share": 0.455,
+   "D": 0.709
+  },
+  "Fashion-MNIST": {
+   "matched": 39,
+   "specific": 19,
+   "distinct": 4,
+   "dominant": "mit",
+   "dominant_share": 0.789,
+   "D": 0.38
+  },
+  "Food-101": {
+   "matched": 96,
+   "specific": 9,
+   "distinct": 2,
+   "dominant": "apache-2.0",
+   "dominant_share": 0.556,
+   "D": 0.556
+  },
+  "GTSRB": {
+   "matched": 20,
+   "specific": 4,
+   "distinct": 3,
+   "dominant": "gpl-3.0",
+   "dominant_share": 0.5,
+   "D": 0.833
+  },
+  "IMDB Large Movie Review Dataset": {
+   "matched": 806,
+   "specific": 98,
+   "distinct": 13,
+   "dominant": "mit",
+   "dominant_share": 0.367,
+   "D": 0.753
+  },
+  "ImageNet / ILSVRC": {
+   "matched": 784,
+   "specific": 135,
+   "distinct": 12,
+   "dominant": "apache-2.0",
+   "dominant_share": 0.422,
+   "D": 0.65
+  },
+  "Iris": {
+   "matched": 201,
+   "specific": 79,
+   "distinct": 14,
+   "dominant": "apache-2.0",
+   "dominant_share": 0.316,
+   "D": 0.814
+  },
+  "LFW (Labeled Faces in the Wild)": {
+   "matched": 20,
+   "specific": 4,
+   "distinct": 3,
+   "dominant": "mit",
+   "dominant_share": 0.5,
+   "D": 0.833
+  },
+  "MNIST": {
+   "matched": 355,
+   "specific": 148,
+   "distinct": 14,
+   "dominant": "mit",
+   "dominant_share": 0.52,
+   "D": 0.689
+  },
+  "MS COCO": {
+   "matched": 1064,
+   "specific": 235,
+   "distinct": 16,
+   "dominant": "cc-by-4.0",
+   "dominant_share": 0.311,
+   "D": 0.761
+  },
+  "MVTec AD": {
+   "matched": 75,
+   "specific": 33,
+   "distinct": 5,
+   "dominant": "cc-by-nc-sa-4.0",
+   "dominant_share": 0.606,
+   "D": 0.593
+  },
+  "NSMC (Naver Sentiment Movie Corpus)": {
+   "matched": 4,
+   "specific": 2,
+   "distinct": 1,
+   "dominant": "cc-by-2.0",
+   "dominant_share": 1.0,
+   "D": 0.0
+  },
+  "Naver Shopping Review Corpus (bab2min)": {
+   "matched": 3,
+   "specific": 3,
+   "distinct": 1,
+   "dominant": "cc-by-nc-4.0",
+   "dominant_share": 1.0,
+   "D": 0.0
+  },
+  "Oxford 102 Flowers": {
+   "matched": 71,
+   "specific": 5,
+   "distinct": 5,
+   "dominant": "cc-by-4.0",
+   "dominant_share": 0.2,
+   "D": 1.0
+  },
+  "Oxford-IIIT Pet": {
+   "matched": 44,
+   "specific": 16,
+   "distinct": 2,
+   "dominant": "cc-by-sa-4.0",
+   "dominant_share": 0.875,
+   "D": 0.233
+  },
+  "PASCAL VOC": {
+   "matched": 42,
+   "specific": 8,
+   "distinct": 4,
+   "dominant": "apache-2.0",
+   "dominant_share": 0.5,
+   "D": 0.75
+  },
+  "Places365": {
+   "matched": 17,
+   "specific": 5,
+   "distinct": 1,
+   "dominant": "mit",
+   "dominant_share": 1.0,
+   "D": 0.0
+  },
+  "SQuAD v1.1 / v2.0": {
+   "matched": 981,
+   "specific": 168,
+   "distinct": 14,
+   "dominant": "cc-by-sa-4.0",
+   "dominant_share": 0.274,
+   "D": 0.792
+  },
+  "STL-10": {
+   "matched": 21,
+   "specific": 2,
+   "distinct": 1,
+   "dominant": "mit",
+   "dominant_share": 1.0,
+   "D": 0.0
+  },
+  "SVHN": {
+   "matched": 24,
+   "specific": 4,
+   "distinct": 1,
+   "dominant": "mit",
+   "dominant_share": 1.0,
+   "D": 0.0
+  },
+  "Stanford Sentiment Treebank (SST / SST-2)": {
+   "matched": 383,
+   "specific": 17,
+   "distinct": 4,
+   "dominant": "mit",
+   "dominant_share": 0.471,
+   "D": 0.64
+  },
+  "Tiny ImageNet": {
+   "matched": 66,
+   "specific": 6,
+   "distinct": 3,
+   "dominant": "mit",
+   "dominant_share": 0.667,
+   "D": 0.6
+  },
+  "UCF101": {
+   "matched": 53,
+   "specific": 5,
+   "distinct": 4,
+   "dominant": "apache-2.0",
+   "dominant_share": 0.4,
+   "D": 0.9
+  },
+  "VisA (Visual Anomaly)": {
+   "matched": 56,
+   "specific": 27,
+   "distinct": 4,
+   "dominant": "cc-by-4.0",
+   "dominant_share": 0.778,
+   "D": 0.39
+  },
+  "WikiText-103 (and WikiText-2)": {
+   "matched": 537,
+   "specific": 83,
+   "distinct": 9,
+   "dominant": "cc-by-sa-3.0",
+   "dominant_share": 0.47,
+   "D": 0.712
+  },
+  "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)": {
+   "matched": 216,
+   "specific": 45,
+   "distinct": 4,
+   "dominant": "apache-2.0",
+   "dominant_share": 0.711,
+   "D": 0.453
+  }
+ },
+ "het_summary": {
+  "n_upstreams": 33,
+  "median_D": 0.627,
+  "min": 0.0,
+  "max": 1.0,
+  "distinct_median": 4
+ },
+ "het_restrictive": {
+  "AG News": {
+   "matched": 345,
+   "specific": 27,
+   "distinct": 3,
+   "dominant": "mit",
+   "dominant_share": 0.667,
+   "D": 0.484
+  },
+  "CelebA": {
+   "matched": 177,
+   "specific": 26,
+   "distinct": 7,
+   "dominant": "mit",
+   "dominant_share": 0.538,
+   "D": 0.655
+  },
+  "Cityscapes": {
+   "matched": 65,
+   "specific": 16,
+   "distinct": 2,
+   "dominant": "apache-2.0",
+   "dominant_share": 0.688,
+   "D": 0.458
+  },
+  "FER2013": {
+   "matched": 37,
+   "specific": 11,
+   "distinct": 4,
+   "dominant": "mit",
+   "dominant_share": 0.455,
+   "D": 0.709
+  },
+  "ImageNet / ILSVRC": {
+   "matched": 784,
+   "specific": 135,
+   "distinct": 12,
+   "dominant": "apache-2.0",
+   "dominant_share": 0.422,
+   "D": 0.65
+  },
+  "MVTec AD": {
+   "matched": 75,
+   "specific": 33,
+   "distinct": 5,
+   "dominant": "cc-by-nc-sa-4.0",
+   "dominant_share": 0.606,
+   "D": 0.593
+  },
+  "Oxford-IIIT Pet": {
+   "matched": 44,
+   "specific": 16,
+   "distinct": 2,
+   "dominant": "cc-by-sa-4.0",
+   "dominant_share": 0.875,
+   "D": 0.233
+  },
+  "Places365": {
+   "matched": 17,
+   "specific": 5,
+   "distinct": 1,
+   "dominant": "mit",
+   "dominant_share": 1.0,
+   "D": 0.0
+  },
+  "SQuAD v1.1 / v2.0": {
+   "matched": 981,
+   "specific": 168,
+   "distinct": 14,
+   "dominant": "cc-by-sa-4.0",
+   "dominant_share": 0.274,
+   "D": 0.792
+  },
+  "SVHN": {
+   "matched": 24,
+   "specific": 4,
+   "distinct": 1,
+   "dominant": "mit",
+   "dominant_share": 1.0,
+   "D": 0.0
+  },
+  "WikiText-103 (and WikiText-2)": {
+   "matched": 537,
+   "specific": 83,
+   "distinct": 9,
+   "dominant": "cc-by-sa-3.0",
+   "dominant_share": 0.47,
+   "D": 0.712
+  },
+  "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)": {
+   "matched": 216,
+   "specific": 45,
+   "distinct": 4,
+   "dominant": "apache-2.0",
+   "dominant_share": 0.711,
+   "D": 0.453
+  }
+ },
+ "audit_verdict_values": [
+  [
+   "copy-or-derivative",
+   87
+  ],
+  [
+   "false-positive",
+   8
+  ],
+  [
+   "unclear",
+   5
+  ]
+ ],
+ "corrected": {
+  "n": 3329,
+  "missing": [
+   2623,
+   0.7879
+  ],
+  "understated": [
+   407,
+   0.1223
+  ],
+  "consistent": [
+   141,
+   0.0424
+  ],
+  "indeterminate": [
+   141,
+   0.0424
+  ],
+  "overstated": [
+   9,
+   0.0027
+  ],
+  "cross-restrictive": [
+   8,
+   0.0024
+  ]
+ },
+ "conservative": {
+  "n": 3329,
+  "missing": [
+   2623,
+   0.7879
+  ],
+  "understated": [
+   407,
+   0.1223
+  ],
+  "consistent": [
+   141,
+   0.0424
+  ],
+  "indeterminate": [
+   141,
+   0.0424
+  ],
+  "overstated": [
+   9,
+   0.0027
+  ],
+  "cross-restrictive": [
+   8,
+   0.0024
+  ]
+ },
+ "squad_kor_rule_hits": [
+  "KorQuAD/squad_kor_v1",
+  "yjoonjang/squad_kor_v1",
+  "KorQuAD/squad_kor_v2",
+  "wisenut-nlp-team/squad_kor_v1",
+  "twodigit/squad-kor-v2",
+  "KETI-NLP/kor_squad_v2",
+  "Yomm1927/squad-kor-augmented",
+  "LLM-OS-Models/korean-embedding-performance-v1-sionic-squad-train-60k",
+  "kozistr/kor_squad_v2",
+  "autoevaluate/autoeval-eval-squad_kor_v1-squad_kor_v1-7a81b4-2244371597",
+  "tony9402/kor_squad_v2",
+  "icaruswings/squad_kor_v1",
+  "autoevaluate/autoeval-eval-squad_kor_v1-squad_kor_v1-773ead-31137144965"
+ ],
+ "boot_diff_U_minus_C": {
+  "all": [
+   0.0211,
+   0.1379
+  ],
+  "declared": [
+   0.1064,
+   0.5612
+  ]
+ },
+ "upstreams_U_vs_C": {
+  "U<C": 3,
+  "U>C": 10
+ },
+ "workload_C1": {
+  "flag_restrictive": 165,
+  "flag_permissive": 22,
+  "flagged_total": 187,
+  "pool": 4496,
+  "per_1000": 41.6,
+  "restrictive_share_of_flagged": 0.8824,
+  "recall": 0.0494,
+  "perm_rate": 0.0191
+ },
+ "workload_triage": {
+  "flag_restrictive": 2937,
+  "flag_permissive": 945,
+  "flagged_total": 3882,
+  "pool": 4496,
+  "per_1000": 863.4,
+  "restrictive_share_of_flagged": 0.7566,
+  "recall": 0.8788,
+  "perm_rate": 0.8189
+ },
+ "dl_scenarios": {
+  "A_all": {
+   "consistent": 0.7782,
+   "missing": 0.0887,
+   "understated": 0.0518,
+   "indeterminate": 0.0806
+  },
+  "B_no_wikitext": {
+   "consistent": 0.2758,
+   "missing": 0.2896,
+   "understated": 0.169,
+   "indeterminate": 0.2633
+  },
+  "C_no_imagenet_paste": {
+   "consistent": 0.7962,
+   "missing": 0.0907,
+   "understated": 0.0299,
+   "indeterminate": 0.0825
+  },
+  "D_neither": {
+   "consistent": 0.2977,
+   "missing": 0.3126,
+   "understated": 0.103,
+   "indeterminate": 0.2842
+  }
+ },
+ "imagenet_paste_share_of_understated_dl": 0.4355,
+ "models_restr_multiparent_pairs": 151
+}

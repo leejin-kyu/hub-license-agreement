@@ -1,0 +1,366 @@
+{
+ "random50": [
+  {
+   "id": "sagnikrayc/musique-squad",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "apache-2.0",
+   "dl": 318
+  },
+  {
+   "id": "chenzhe0000/wikitext_cleaned",
+   "dataset": "WikiText-103 (and WikiText-2)",
+   "lic": "mit",
+   "dl": 27
+  },
+  {
+   "id": "taesiri/imagenet-hard",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "mit",
+   "dl": 306
+  },
+  {
+   "id": "chenqing1218/preprocessed-imagenet-1k",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "mit",
+   "dl": 6
+  },
+  {
+   "id": "h0ssn/wikitext-calibration-800-mia",
+   "dataset": "WikiText-103 (and WikiText-2)",
+   "lic": "mit",
+   "dl": 22
+  },
+  {
+   "id": "brendel-group/ImageNet-DomainNet-NvR",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "cc-by-4.0",
+   "dl": 42
+  },
+  {
+   "id": "soumendradhanee/celeba-hq-faces",
+   "dataset": "CelebA",
+   "lic": "wtfpl",
+   "dl": 12
+  },
+  {
+   "id": "xmutly/ImageNet-1K-Unzipped",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "mit",
+   "dl": 43
+  },
+  {
+   "id": "waashk/yelp_2013",
+   "dataset": "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+   "lic": "mit",
+   "dl": 423
+  },
+  {
+   "id": "G-REPA/imagenet-latents-invae-f16d32",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "mit",
+   "dl": 346
+  },
+  {
+   "id": "Sta8is/cityscapes_segmenter_ids",
+   "dataset": "Cityscapes",
+   "lic": "mit",
+   "dl": 25
+  },
+  {
+   "id": "yyu/agnews-attrprompt",
+   "dataset": "AG News",
+   "lic": "apache-2.0",
+   "dl": 108
+  },
+  {
+   "id": "KirinZheng/imagenet_1k",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "apache-2.0",
+   "dl": 7
+  },
+  {
+   "id": "skj092/ag_news_bin",
+   "dataset": "AG News",
+   "lic": "mit",
+   "dl": 6
+  },
+  {
+   "id": "XimiaoZhang/MVTec-2K",
+   "dataset": "MVTec AD",
+   "lic": "apache-2.0",
+   "dl": 1535
+  },
+  {
+   "id": "CATIE-AQ/squad_v2_french_translated_fr_prompt_question_generation_with_answer",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "apache-2.0",
+   "dl": 58
+  },
+  {
+   "id": "hamishivi/rds-sels-squad-top326k",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "odc-by",
+   "dl": 37
+  },
+  {
+   "id": "SamerAttrah/FER2013_blendshapes_dataset_example_Partial",
+   "dataset": "FER2013",
+   "lic": "apache-2.0",
+   "dl": 30
+  },
+  {
+   "id": "Christoph911/German-legal-SQuAD",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "mit",
+   "dl": 99
+  },
+  {
+   "id": "G-REPA/imagenet-latents-davae-invae-align1.5-400k",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "mit",
+   "dl": 303
+  },
+  {
+   "id": "Jungwon-Lee/imagenet_calibration_10000",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "apache-2.0",
+   "dl": 9
+  },
+  {
+   "id": "Lots-of-LoRAs/task1541_agnews_classification",
+   "dataset": "AG News",
+   "lic": "apache-2.0",
+   "dl": 85
+  },
+  {
+   "id": "h0ssn/wikitext-calibration-100-mia",
+   "dataset": "WikiText-103 (and WikiText-2)",
+   "lic": "mit",
+   "dl": 23
+  },
+  {
+   "id": "h0ssn/wikitext-calibration-700-mia",
+   "dataset": "WikiText-103 (and WikiText-2)",
+   "lic": "mit",
+   "dl": 18
+  },
+  {
+   "id": "aniket32/yelp-review-intelligence-artifacts",
+   "dataset": "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+   "lic": "mit",
+   "dl": 9
+  },
+  {
+   "id": "zelaki/imagenet_train_repa",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "mit",
+   "dl": 28
+  },
+  {
+   "id": "h0ssn/ag_news-calibration-200-mia",
+   "dataset": "AG News",
+   "lic": "mit",
+   "dl": 21
+  },
+  {
+   "id": "richwardle/reduced-imagenet",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "apache-2.0",
+   "dl": 25
+  },
+  {
+   "id": "maloyan/vqgan16k_reconstruction_celebA",
+   "dataset": "CelebA",
+   "lic": "mit",
+   "dl": 1027
+  },
+  {
+   "id": "derek-thomas/squad-v1.1-t5-question-generation",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "cc-by-4.0",
+   "dl": 293
+  },
+  {
+   "id": "yashraizad/yelp-open-dataset-top-users",
+   "dataset": "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+   "lic": "apache-2.0",
+   "dl": 11
+  },
+  {
+   "id": "Henry-coder-H/Cityscapes_M3FD",
+   "dataset": "Cityscapes",
+   "lic": "apache-2.0",
+   "dl": 58
+  },
+  {
+   "id": "CATIE-AQ/squad_v2_french_translated_fr_prompt_context_generation_with_answer_and_question",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "apache-2.0",
+   "dl": 40
+  },
+  {
+   "id": "UPShf/FlowTalk-V1.1_ImageNet-1k-captions_captions-only",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "apache-2.0",
+   "dl": 29
+  },
+  {
+   "id": "nc33/multispan_squad_v2",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "mit",
+   "dl": 34
+  },
+  {
+   "id": "pszemraj/wikitext_document_level-103_reformat",
+   "dataset": "WikiText-103 (and WikiText-2)",
+   "lic": "apache-2.0",
+   "dl": 16
+  },
+  {
+   "id": "XimiaoZhang/MVTec-FS",
+   "dataset": "MVTec AD",
+   "lic": "apache-2.0",
+   "dl": 255
+  },
+  {
+   "id": "sh-islam/ciln-bench-agnews",
+   "dataset": "AG News",
+   "lic": "mit",
+   "dl": 50
+  },
+  {
+   "id": "DavidVivancos/MindBigData2022_Imagenet_IN_Spct",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "odbl",
+   "dl": 34
+  },
+  {
+   "id": "chitradrishti/fer2013",
+   "dataset": "FER2013",
+   "lic": "mit",
+   "dl": 294
+  },
+  {
+   "id": "BoodyAhmedHamdy/EgyLaw-Squad",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "mit",
+   "dl": 35
+  },
+  {
+   "id": "fabioferreiracs/squad_v1_pt",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "apache-2.0",
+   "dl": 6
+  },
+  {
+   "id": "None00000/CelebA_embedding_StyleGAN_to_VAE",
+   "dataset": "CelebA",
+   "lic": "cc-by-4.0",
+   "dl": 110
+  },
+  {
+   "id": "yashraizada/yelp-open-dataset-checkin",
+   "dataset": "Yelp Open Dataset (and Yelp Review Polarity/Full derived sets)",
+   "lic": "apache-2.0",
+   "dl": 16
+  },
+  {
+   "id": "ijahidul/SQuAD_subset",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "apache-2.0",
+   "dl": 23
+  },
+  {
+   "id": "ParallelnoMinded/promo_squad_ru",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "apache-2.0",
+   "dl": 13
+  },
+  {
+   "id": "nc33/MultiSpan_SQUAD",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "mit",
+   "dl": 18
+  },
+  {
+   "id": "oeg/CelebA_Sent2Vect_Sp",
+   "dataset": "CelebA",
+   "lic": "apache-2.0",
+   "dl": 68
+  },
+  {
+   "id": "AlexFierro9/imagenet-1k_test",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "bsd-2-clause",
+   "dl": 37
+  },
+  {
+   "id": "MSherbinii/mvtec-ad-metal-nut",
+   "dataset": "MVTec AD",
+   "lic": "mit",
+   "dl": 1349
+  }
+ ],
+ "top10": [
+  {
+   "id": "helenqu/ImageNet-Paste",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "mit",
+   "dl": 144302
+  },
+  {
+   "id": "axiong/imagenet-r",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "mit",
+   "dl": 25977
+  },
+  {
+   "id": "krishnateja95/ImageNet-Think",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "cc-by-4.0",
+   "dl": 18472
+  },
+  {
+   "id": "ChristophSchuhmann/Imagenet-1k-SD-1.4",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "apache-2.0",
+   "dl": 17739
+  },
+  {
+   "id": "lhoestq/custom_squad",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "cc-by-4.0",
+   "dl": 9750
+  },
+  {
+   "id": "barkermrl/imagenet-a",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "mit",
+   "dl": 8650
+  },
+  {
+   "id": "lmqg/qg_squad",
+   "dataset": "SQuAD v1.1 / v2.0",
+   "lic": "cc-by-4.0",
+   "dl": 6231
+  },
+  {
+   "id": "rumenguin/places365-val",
+   "dataset": "Places365",
+   "lic": "mit",
+   "dl": 6176
+  },
+  {
+   "id": "visual-layer/imagenet-1k-vl-enriched",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "apache-2.0",
+   "dl": 6174
+  },
+  {
+   "id": "WNJXYK/TTA-ImageNet-C",
+   "dataset": "ImageNet / ILSVRC",
+   "lic": "cc-by-4.0",
+   "dl": 5133
+  }
+ ]
+}
